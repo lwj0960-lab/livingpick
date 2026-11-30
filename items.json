@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T20:05:00+09:00",
+  "updatedAt": "2026-11-30T22:50:00+09:00",
   "channel": {
     "name": "오늘의 생활픽",
     "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -16,6 +16,42 @@
     { "id": "living", "label": "생활잡화" }
   ],
   "items": [
+    {
+      "id": "ep04",
+      "ep": 4,
+      "category": "humid",
+      "title": "탐사 빛차단 뽁뽁이 단열시트",
+      "model": "1m x 2.2m · 3개",
+      "summary": "물만 뿌려 붙이는 무점착 단열시트 · 빛차단 암막 · 3개입 · 리뷰 7,149개",
+      "price": 11990,
+      "originalPrice": 13990,
+      "discount": 14,
+      "shipping": "로켓배송",
+      "rating": 5.0,
+      "reviews": 7149,
+      "thumb": "assets/ep04.jpg",
+      "url": "https://link.coupang.com/a/i6pKK1d51o",
+      "tags": ["단열시트", "뽁뽁이", "창문단열", "결로방지", "겨울자취", "원룸겨울"],
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "ep03",
+      "ep": 3,
+      "category": "clean",
+      "title": "혼스 침구 청소기 5단계 알러지케어",
+      "model": "HSBC-1000 (화이트)",
+      "summary": "이불 위를 미는 침구 청소기 · UV 램프·50도 열풍·헤파필터 · 먼지통 물세척 · 리뷰 6,699개",
+      "price": 39900,
+      "originalPrice": 57900,
+      "discount": 31,
+      "shipping": "로켓배송",
+      "rating": 4.5,
+      "reviews": 6699,
+      "thumb": "assets/ep03.jpg",
+      "url": "https://link.coupang.com/a/i6pGjb8FCS",
+      "tags": ["침구청소기", "이불청소기", "자취템", "원룸가전", "겨울청소", "침구관리"],
+      "addedAt": "2026-11-30"
+    },
     {
       "id": "ep02",
       "ep": 2,
