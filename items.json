@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T18:10:00+09:00",
+  "updatedAt": "2026-11-30T20:05:00+09:00",
   "channel": {
     "name": "오늘의 생활픽",
     "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -16,6 +16,24 @@
     { "id": "living", "label": "생활잡화" }
   ],
   "items": [
+    {
+      "id": "ep02",
+      "ep": 2,
+      "category": "humid",
+      "title": "에어보나 판넬식 접이식 파티션 히터",
+      "model": "AB-992PH",
+      "summary": "3면 펠트 패널 접이식 · 무풍 4단 온도조절 · 165W · 무릎담요 구성 · 리뷰 2,216개",
+      "price": 38530,
+      "originalPrice": 140000,
+      "discount": 72,
+      "shipping": "로켓배송",
+      "rating": 5.0,
+      "reviews": 2216,
+      "thumb": "assets/ep02.jpg",
+      "url": "https://link.coupang.com/a/i6bvHjKDRs",
+      "tags": ["파티션히터", "접이식히터", "책상히터", "발난로", "무풍히터", "사무실히터", "겨울필수템"],
+      "addedAt": "2026-11-30"
+    },
     {
       "id": "ep01",
       "ep": 1,
