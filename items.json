@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-30T18:10:00+09:00",
+  "channel": {
+    "name": "오늘의 생활픽",
+    "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
+    "handle": "@livingpick_today",
+    "profileImage": "profile.png",
+    "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+  },
+  "categories": [
+    { "id": "all", "label": "전체" },
+    { "id": "humid", "label": "가습·계절" },
+    { "id": "kitchen", "label": "주방" },
+    { "id": "clean", "label": "청소·수납" },
+    { "id": "living", "label": "생활잡화" }
+  ],
+  "items": [
+    {
+      "id": "ep01",
+      "ep": 1,
+      "category": "humid",
+      "title": "홈플래닛 초음파 가습기 2L",
+      "model": "H1008A1",
+      "summary": "2L 대용량 16시간 가습 · 간편세척 · 무드등 · 리뷰 8,040개",
+      "price": 24990,
+      "originalPrice": 32800,
+      "discount": 23,
+      "shipping": "로켓배송",
+      "rating": 4.6,
+      "reviews": 8040,
+      "thumb": "assets/ep01.jpg",
+      "url": "https://link.coupang.com/a/i54a5Eq0GW",
+      "tags": ["가습기", "초음파가습기", "원룸가습기", "겨울가습기", "자취템"],
+      "addedAt": "2026-11-30"
+    }
+  ]
+}
