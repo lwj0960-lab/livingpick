@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T22:50:00+09:00",
+  "updatedAt": "2026-12-01T14:45:00+09:00",
   "channel": {
     "name": "오늘의 생활픽",
     "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -9,13 +9,78 @@
     "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "categories": [
-    { "id": "all", "label": "전체" },
-    { "id": "humid", "label": "가습·계절" },
-    { "id": "kitchen", "label": "주방" },
-    { "id": "clean", "label": "청소·수납" },
-    { "id": "living", "label": "생활잡화" }
+    {
+      "id": "all",
+      "label": "전체"
+    },
+    {
+      "id": "humid",
+      "label": "가습·계절"
+    },
+    {
+      "id": "kitchen",
+      "label": "주방"
+    },
+    {
+      "id": "clean",
+      "label": "청소·수납"
+    },
+    {
+      "id": "living",
+      "label": "생활잡화"
+    }
   ],
   "items": [
+    {
+      "id": "ep06",
+      "ep": 6,
+      "category": "living",
+      "title": "보아르 슈즈쏙 신발 건조기",
+      "model": "VET-127WH · 화이트",
+      "summary": "신발 안에 꽂아두고 켜두는 건조봉 2개 · UV 램프 구조 · 접이식(95mm) · 소음 60dB · 리뷰 878개",
+      "price": 37900,
+      "originalPrice": 42900,
+      "discount": 11,
+      "shipping": "로켓배송",
+      "rating": 5.0,
+      "reviews": 878,
+      "thumb": "assets/ep06.jpg",
+      "url": "https://link.coupang.com/a/i7uKlXGBXg",
+      "tags": [
+        "신발건조기",
+        "운동화건조",
+        "젖은신발",
+        "접이식건조기",
+        "겨울운동화",
+        "자취템"
+      ],
+      "addedAt": "2026-12-01"
+    },
+    {
+      "id": "ep05",
+      "ep": 5,
+      "category": "living",
+      "title": "필립스 보풀제거기",
+      "model": "GC-026 · 블루",
+      "summary": "옷감 위를 밀면 보풀이 정리되는 보풀제거기 · 3중날 · 건전지식 · 옷감 전용 · 리뷰 42,668개",
+      "price": 14600,
+      "originalPrice": 25000,
+      "discount": 41,
+      "shipping": "로켓배송",
+      "rating": 4.5,
+      "reviews": 42668,
+      "thumb": "assets/ep05.jpg",
+      "url": "https://link.coupang.com/a/i7uJkQPGk8",
+      "tags": [
+        "보풀제거기",
+        "니트보풀",
+        "겨울옷관리",
+        "옷먼지",
+        "자취템",
+        "필립스"
+      ],
+      "addedAt": "2026-12-01"
+    },
     {
       "id": "ep04",
       "ep": 4,
@@ -31,7 +96,14 @@
       "reviews": 7149,
       "thumb": "assets/ep04.jpg",
       "url": "https://link.coupang.com/a/i6pKK1d51o",
-      "tags": ["단열시트", "뽁뽁이", "창문단열", "결로방지", "겨울자취", "원룸겨울"],
+      "tags": [
+        "단열시트",
+        "뽁뽁이",
+        "창문단열",
+        "결로방지",
+        "겨울자취",
+        "원룸겨울"
+      ],
       "addedAt": "2026-11-30"
     },
     {
@@ -49,7 +121,14 @@
       "reviews": 6699,
       "thumb": "assets/ep03.jpg",
       "url": "https://link.coupang.com/a/i6pGjb8FCS",
-      "tags": ["침구청소기", "이불청소기", "자취템", "원룸가전", "겨울청소", "침구관리"],
+      "tags": [
+        "침구청소기",
+        "이불청소기",
+        "자취템",
+        "원룸가전",
+        "겨울청소",
+        "침구관리"
+      ],
       "addedAt": "2026-11-30"
     },
     {
@@ -67,7 +146,15 @@
       "reviews": 2216,
       "thumb": "assets/ep02.jpg",
       "url": "https://link.coupang.com/a/i6bvHjKDRs",
-      "tags": ["파티션히터", "접이식히터", "책상히터", "발난로", "무풍히터", "사무실히터", "겨울필수템"],
+      "tags": [
+        "파티션히터",
+        "접이식히터",
+        "책상히터",
+        "발난로",
+        "무풍히터",
+        "사무실히터",
+        "겨울필수템"
+      ],
       "addedAt": "2026-11-30"
     },
     {
@@ -85,7 +172,13 @@
       "reviews": 8040,
       "thumb": "assets/ep01.jpg",
       "url": "https://link.coupang.com/a/i54a5Eq0GW",
-      "tags": ["가습기", "초음파가습기", "원룸가습기", "겨울가습기", "자취템"],
+      "tags": [
+        "가습기",
+        "초음파가습기",
+        "원룸가습기",
+        "겨울가습기",
+        "자취템"
+      ],
       "addedAt": "2026-11-30"
     }
   ]
