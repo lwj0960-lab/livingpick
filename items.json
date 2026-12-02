@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T15:30:00+09:00",
+  "updatedAt": "2026-12-03T08:35:00+09:00",
   "channel": {
     "name": "오늘의 생활픽",
     "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -28,9 +28,37 @@
     {
       "id": "living",
       "label": "생활잡화"
+    },
+    {
+      "id": "health",
+      "label": "건강·케어"
     }
   ],
   "items": [
+    {
+      "id": "ep11",
+      "ep": 11,
+      "category": "health",
+      "title": "풀리오 목 어깨 두드림 온열 마사지기 V3",
+      "model": "N003 · 다크퍼플",
+      "summary": "주무름·두드림·반복 3가지 모드 · 온열 · 배터리 2,500mAh · 상품평 920",
+      "price": 117000,
+      "originalPrice": 266000,
+      "discount": 56,
+      "shipping": "로켓배송",
+      "reviews": 920,
+      "thumb": "assets/ep11.jpg",
+      "url": "https://link.coupang.com/a/japL9ZtgzI",
+      "tags": [
+        "목어깨마사지기",
+        "온열마사지기",
+        "건강케어",
+        "직장인템",
+        "출근템",
+        "풀리오"
+      ],
+      "addedAt": "2026-12-03"
+    },
     {
       "id": "ep10",
       "ep": 10,
