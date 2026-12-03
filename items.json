@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T00:05:00+09:00",
+  "updatedAt": "2026-12-03T23:56:00+09:00",
   "channel": {
     "name": "오늘의 생활픽",
     "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -47,6 +47,27 @@
     }
   ],
   "items": [
+    {
+      "id": "ep14",
+      "ep": 14,
+      "category": "clean",
+      "title": "오아 클린스틱 핸디 무선 청소기 OA-CL010",
+      "model": "OA-CL010 · 화이트 · 핸디+스틱",
+      "summary": "사용시간 25분 · 소비전력 13.5W · 헤파필터 · 먼지통 분리 · 상품평 1,033",
+      "price": 72350,
+      "shipping": "무료배송",
+      "reviews": 1033,
+      "thumb": "assets/ep14.jpg",
+      "url": "https://link.coupang.com/a/jbnupxDpFA",
+      "tags": [
+        "무선청소기",
+        "핸디청소기",
+        "오아클린스틱",
+        "소파청소",
+        "자취템"
+      ],
+      "addedAt": "2026-12-03"
+    },
     {
       "id": "ep16",
       "ep": 16,
