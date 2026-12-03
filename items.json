@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T08:35:00+09:00",
+  "updatedAt": "2026-12-03T14:35:00+09:00",
   "channel": {
     "name": "오늘의 생활픽",
     "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -32,9 +32,36 @@
     {
       "id": "health",
       "label": "건강·케어"
+    },
+    {
+      "id": "desk",
+      "label": "직장인 데스크"
     }
   ],
   "items": [
+    {
+      "id": "ep12",
+      "ep": 12,
+      "category": "desk",
+      "title": "베이스어스 4세대 블루라이트차단 모니터 조명 스크린바",
+      "model": "i-wok 2 · 블랙 · 442mm",
+      "summary": "색온도 2,700~6,500K 3단계 · 터치식 밝기 조절 · 알루미늄 바디 · 리뷰 596",
+      "price": 49900,
+      "originalPrice": 69900,
+      "discount": 28,
+      "shipping": "무료배송",
+      "reviews": 596,
+      "thumb": "assets/ep12.jpg",
+      "url": "https://link.coupang.com/a/jaO5ELNy1Y",
+      "tags": [
+        "모니터조명",
+        "스크린바",
+        "직장인템",
+        "데스크테리어",
+        "베이스어스"
+      ],
+      "addedAt": "2026-12-03"
+    },
     {
       "id": "ep11",
       "ep": 11,
