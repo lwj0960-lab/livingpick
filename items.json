@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T14:35:00+09:00",
+  "updatedAt": "2026-12-03T19:58:00+09:00",
   "channel": {
     "name": "오늘의 생활픽",
     "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -36,9 +36,36 @@
     {
       "id": "desk",
       "label": "직장인 데스크"
+    },
+    {
+      "id": "car",
+      "label": "차량·겨울"
     }
   ],
   "items": [
+    {
+      "id": "ep13",
+      "ep": 13,
+      "category": "car",
+      "title": "아이리버 휴대용 엉뜨 USB 온열 전기방석 IHP-270U",
+      "model": "IHP-270U · 만다린오렌지 · 270×270mm",
+      "summary": "35/45/50/55도 4단계 온도조절 · 12시간·24시간 타이머 · USB 전원 · 상품평 474",
+      "price": 31200,
+      "originalPrice": 39800,
+      "discount": 21,
+      "shipping": "로켓배송",
+      "reviews": 474,
+      "thumb": "assets/ep13.jpg",
+      "url": "https://link.coupang.com/a/jbb0IQ8MfY",
+      "tags": [
+        "차량용온열방석",
+        "USB방석",
+        "아이리버",
+        "겨울차량템",
+        "출근길필수템"
+      ],
+      "addedAt": "2026-12-03"
+    },
     {
       "id": "ep12",
       "ep": 12,
