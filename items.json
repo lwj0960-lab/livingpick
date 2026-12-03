@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T19:58:00+09:00",
+  "updatedAt": "2026-12-04T00:05:00+09:00",
   "channel": {
     "name": "오늘의 생활픽",
     "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -40,9 +40,59 @@
     {
       "id": "car",
       "label": "차량·겨울"
+    },
+    {
+      "id": "light",
+      "label": "조명·무드"
     }
   ],
   "items": [
+    {
+      "id": "ep16",
+      "ep": 16,
+      "category": "humid",
+      "title": "BOACE 미니 가습기 벽난로 무드등 무소음 초음파 가습기",
+      "model": "HY05 · 무광 블랙",
+      "summary": "불멍 LED + 초음파 가습 · 리모컨·타이머 · 저소음 설계 · 리뷰 1,359",
+      "price": 33900,
+      "originalPrice": 100000,
+      "discount": 66,
+      "shipping": "무료배송",
+      "reviews": 1359,
+      "thumb": "assets/ep16.jpg",
+      "url": "https://link.coupang.com/a/jbpAzr9odg",
+      "tags": [
+        "불멍가습기",
+        "벽난로무드등",
+        "겨울가습기",
+        "불멍",
+        "오늘의생활픽"
+      ],
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "ep15",
+      "ep": 15,
+      "category": "light",
+      "title": "자기부상 무드등 공중부양 조명 떠있는 전구 램프 (원형)",
+      "model": "원형 · 우드 베이스",
+      "summary": "전구가 공중에 떠서 회전 · 내리면 자석처럼 부착 · 무료배송 · 리뷰 12 · 만족도 100%",
+      "price": 53530,
+      "originalPrice": 53530,
+      "discount": 0,
+      "shipping": "무료배송",
+      "reviews": 12,
+      "thumb": "assets/ep15.jpg",
+      "url": "https://link.coupang.com/a/jbpijJq16q",
+      "tags": [
+        "자기부상무드등",
+        "떠있는전구",
+        "무드등",
+        "인테리어소품",
+        "오늘의생활픽"
+      ],
+      "addedAt": "2026-12-03"
+    },
     {
       "id": "ep13",
       "ep": 13,
