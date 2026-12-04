@@ -1,459 +1,487 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-04T08:55:00+09:00",
-  "channel": {
-    "name": "오늘의 생활픽",
-    "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
-    "handle": "@livingpick_today",
-    "profileImage": "profile.png",
-    "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+ "schemaVersion": 1,
+ "updatedAt": "2026-12-04T14:00:00+09:00",
+ "channel": {
+  "name": "오늘의 생활픽",
+  "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
+  "handle": "@livingpick_today",
+  "profileImage": "profile.png",
+  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+ },
+ "categories": [
+  {
+   "id": "all",
+   "label": "전체"
   },
-  "categories": [
-    {
-      "id": "all",
-      "label": "전체"
-    },
-    {
-      "id": "humid",
-      "label": "가습·계절"
-    },
-    {
-      "id": "kitchen",
-      "label": "주방"
-    },
-    {
-      "id": "clean",
-      "label": "청소·수납"
-    },
-    {
-      "id": "living",
-      "label": "생활잡화"
-    },
-    {
-      "id": "health",
-      "label": "건강·케어"
-    },
-    {
-      "id": "desk",
-      "label": "직장인 데스크"
-    },
-    {
-      "id": "car",
-      "label": "차량·겨울"
-    },
-    {
-      "id": "light",
-      "label": "조명·무드"
-    }
-  ],
-  "items": [
-    {
-      "id": "ep17",
-      "ep": 17,
-      "category": "kitchen",
-      "title": "쿠첸 5L 에어프라이어 COV-D050G",
-      "model": "COV-D050G · 그레이 · 5L 사각 바스켓",
-      "summary": "360도 고속 순환 · 80~200℃ · 1~60분 다이얼 · 통닭 한 마리 · 리뷰 2,918",
-      "price": 69000,
-      "originalPrice": 125820,
-      "discountRate": 45,
-      "shipping": "내일 도착",
-      "reviews": 2918,
-      "rating": 5.0,
-      "thumb": "assets/ep17.jpg",
-      "url": "https://link.coupang.com/a/jb4LOKvTsy",
-      "tags": [
-        "에어프라이어",
-        "쿠첸에어프라이어",
-        "통닭",
-        "자취요리",
-        "오늘의생활픽"
-      ],
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "ep14",
-      "ep": 14,
-      "category": "clean",
-      "title": "오아 클린스틱 핸디 무선 청소기 OA-CL010",
-      "model": "OA-CL010 · 화이트 · 핸디+스틱",
-      "summary": "사용시간 25분 · 소비전력 13.5W · 헤파필터 · 먼지통 분리 · 상품평 1,033",
-      "price": 72350,
-      "shipping": "무료배송",
-      "reviews": 1033,
-      "thumb": "assets/ep14.jpg",
-      "url": "https://link.coupang.com/a/jbnupxDpFA",
-      "tags": [
-        "무선청소기",
-        "핸디청소기",
-        "오아클린스틱",
-        "소파청소",
-        "자취템"
-      ],
-      "addedAt": "2026-12-03"
-    },
-    {
-      "id": "ep16",
-      "ep": 16,
-      "category": "humid",
-      "title": "BOACE 미니 가습기 벽난로 무드등 무소음 초음파 가습기",
-      "model": "HY05 · 무광 블랙",
-      "summary": "불멍 LED + 초음파 가습 · 리모컨·타이머 · 저소음 설계 · 리뷰 1,359",
-      "price": 33900,
-      "originalPrice": 100000,
-      "discount": 66,
-      "shipping": "무료배송",
-      "reviews": 1359,
-      "thumb": "assets/ep16.jpg",
-      "url": "https://link.coupang.com/a/jbpAzr9odg",
-      "tags": [
-        "불멍가습기",
-        "벽난로무드등",
-        "겨울가습기",
-        "불멍",
-        "오늘의생활픽"
-      ],
-      "addedAt": "2026-12-03"
-    },
-    {
-      "id": "ep15",
-      "ep": 15,
-      "category": "light",
-      "title": "자기부상 무드등 공중부양 조명 떠있는 전구 램프 (원형)",
-      "model": "원형 · 우드 베이스",
-      "summary": "전구가 공중에 떠서 회전 · 내리면 자석처럼 부착 · 무료배송 · 리뷰 12 · 만족도 100%",
-      "price": 53530,
-      "originalPrice": 53530,
-      "discount": 0,
-      "shipping": "무료배송",
-      "reviews": 12,
-      "thumb": "assets/ep15.jpg",
-      "url": "https://link.coupang.com/a/jbpijJq16q",
-      "tags": [
-        "자기부상무드등",
-        "떠있는전구",
-        "무드등",
-        "인테리어소품",
-        "오늘의생활픽"
-      ],
-      "addedAt": "2026-12-03"
-    },
-    {
-      "id": "ep13",
-      "ep": 13,
-      "category": "car",
-      "title": "아이리버 휴대용 엉뜨 USB 온열 전기방석 IHP-270U",
-      "model": "IHP-270U · 만다린오렌지 · 270×270mm",
-      "summary": "35/45/50/55도 4단계 온도조절 · 12시간·24시간 타이머 · USB 전원 · 상품평 474",
-      "price": 31200,
-      "originalPrice": 39800,
-      "discount": 21,
-      "shipping": "로켓배송",
-      "reviews": 474,
-      "thumb": "assets/ep13.jpg",
-      "url": "https://link.coupang.com/a/jbb0IQ8MfY",
-      "tags": [
-        "차량용온열방석",
-        "USB방석",
-        "아이리버",
-        "겨울차량템",
-        "출근길필수템"
-      ],
-      "addedAt": "2026-12-03"
-    },
-    {
-      "id": "ep12",
-      "ep": 12,
-      "category": "desk",
-      "title": "베이스어스 4세대 블루라이트차단 모니터 조명 스크린바",
-      "model": "i-wok 2 · 블랙 · 442mm",
-      "summary": "색온도 2,700~6,500K 3단계 · 터치식 밝기 조절 · 알루미늄 바디 · 리뷰 596",
-      "price": 49900,
-      "originalPrice": 69900,
-      "discount": 28,
-      "shipping": "무료배송",
-      "reviews": 596,
-      "thumb": "assets/ep12.jpg",
-      "url": "https://link.coupang.com/a/jaO5ELNy1Y",
-      "tags": [
-        "모니터조명",
-        "스크린바",
-        "직장인템",
-        "데스크테리어",
-        "베이스어스"
-      ],
-      "addedAt": "2026-12-03"
-    },
-    {
-      "id": "ep11",
-      "ep": 11,
-      "category": "health",
-      "title": "풀리오 목 어깨 두드림 온열 마사지기 V3",
-      "model": "N003 · 다크퍼플",
-      "summary": "주무름·두드림·반복 3가지 모드 · 온열 · 배터리 2,500mAh · 상품평 920",
-      "price": 117000,
-      "originalPrice": 266000,
-      "discount": 56,
-      "shipping": "로켓배송",
-      "reviews": 920,
-      "thumb": "assets/ep11.jpg",
-      "url": "https://link.coupang.com/a/japL9ZtgzI",
-      "tags": [
-        "목어깨마사지기",
-        "온열마사지기",
-        "건강케어",
-        "직장인템",
-        "출근템",
-        "풀리오"
-      ],
-      "addedAt": "2026-12-03"
-    },
-    {
-      "id": "ep10",
-      "ep": 10,
-      "category": "living",
-      "title": "필립스 핸디형 스팀다리미 1000 시리즈",
-      "model": "STH1000/10 · 혼합색상",
-      "summary": "900W · 물통 85ml · 옷걸이에 건 채로 스팀 · 리뷰 9,317",
-      "price": 35500,
-      "originalPrice": 64300,
-      "discount": 44,
-      "shipping": "로켓배송",
-      "reviews": 9317,
-      "thumb": "assets/ep10.jpg",
-      "url": "https://link.coupang.com/a/i89XmD4WCO",
-      "tags": [
-        "스팀다리미",
-        "핸디형다리미",
-        "필립스",
-        "출근룩",
-        "자취템",
-        "의류관리"
-      ],
-      "addedAt": "2026-12-02"
-    },
-    {
-      "id": "ep09",
-      "ep": 9,
-      "category": "living",
-      "title": "무타공 자석 2단 신발 정리대 40~73cm",
-      "model": "회색 · 40~73cm",
-      "summary": "철제 문에 자석으로 부착 · 길이 40~73cm 조절 · 2단 수납 · 리뷰 15",
-      "price": 12890,
-      "originalPrice": 29800,
-      "discount": 56,
-      "shipping": "무료배송",
-      "reviews": 15,
-      "thumb": "assets/ep09.jpg",
-      "url": "https://link.coupang.com/a/i89URppWP6",
-      "tags": [
-        "현관정리",
-        "신발정리대",
-        "무타공",
-        "자석정리함",
-        "원룸인테리어",
-        "수납"
-      ],
-      "addedAt": "2026-12-02"
-    },
-    {
-      "id": "ep08",
-      "ep": 8,
-      "category": "kitchen",
-      "title": "하늬홈 전동 자동 진공 쌀통 10kg",
-      "model": "투명 · 10kg",
-      "summary": "버튼 한 번에 진공 밀폐 · 10kg 수납 · 투명 뚜껑으로 잔량 확인 · 리뷰 90",
-      "price": 28900,
-      "originalPrice": 89900,
-      "discount": 67,
-      "shipping": "무료배송",
-      "reviews": 90,
-      "thumb": "assets/ep08.jpg",
-      "url": "https://link.coupang.com/a/i89Qx0IdNY",
-      "tags": [
-        "쌀통",
-        "진공쌀통",
-        "쌀보관",
-        "주방정리",
-        "자취템",
-        "밀폐용기"
-      ],
-      "addedAt": "2026-12-02"
-    },
-    {
-      "id": "ep07",
-      "ep": 7,
-      "category": "clean",
-      "title": "보아르 워시스핀C 욕실 무선 미니청소기",
-      "model": "VCL-031WH · 화이트",
-      "summary": "무선 전동 브러시 · 브러시 교체형 · 사용 4시간 / 충전 4시간 · 리뷰 912",
-      "price": 23910,
-      "originalPrice": 23910,
-      "discount": 0,
-      "shipping": "로켓배송",
-      "rating": 4.5,
-      "reviews": 912,
-      "thumb": "assets/ep07.jpg",
-      "url": "https://link.coupang.com/a/i89LwikfSu",
-      "tags": [
-        "욕실청소",
-        "줄눈청소",
-        "전동청소솔",
-        "무선청소기",
-        "자취템",
-        "욕실청소기"
-      ],
-      "addedAt": "2026-12-02"
-    },
-    {
-      "id": "ep06",
-      "ep": 6,
-      "category": "living",
-      "title": "보아르 슈즈쏙 신발 건조기",
-      "model": "VET-127WH · 화이트",
-      "summary": "신발 안에 꽂아두고 켜두는 건조봉 2개 · UV 램프 구조 · 접이식(95mm) · 소음 60dB · 리뷰 878개",
-      "price": 37900,
-      "originalPrice": 42900,
-      "discount": 11,
-      "shipping": "로켓배송",
-      "rating": 5.0,
-      "reviews": 878,
-      "thumb": "assets/ep06.jpg",
-      "url": "https://link.coupang.com/a/i7uKlXGBXg",
-      "tags": [
-        "신발건조기",
-        "운동화건조",
-        "젖은신발",
-        "접이식건조기",
-        "겨울운동화",
-        "자취템"
-      ],
-      "addedAt": "2026-12-01"
-    },
-    {
-      "id": "ep05",
-      "ep": 5,
-      "category": "living",
-      "title": "필립스 보풀제거기",
-      "model": "GC-026 · 블루",
-      "summary": "옷감 위를 밀면 보풀이 정리되는 보풀제거기 · 3중날 · 건전지식 · 옷감 전용 · 리뷰 42,668개",
-      "price": 14600,
-      "originalPrice": 25000,
-      "discount": 41,
-      "shipping": "로켓배송",
-      "rating": 4.5,
-      "reviews": 42668,
-      "thumb": "assets/ep05.jpg",
-      "url": "https://link.coupang.com/a/i7uJkQPGk8",
-      "tags": [
-        "보풀제거기",
-        "니트보풀",
-        "겨울옷관리",
-        "옷먼지",
-        "자취템",
-        "필립스"
-      ],
-      "addedAt": "2026-12-01"
-    },
-    {
-      "id": "ep04",
-      "ep": 4,
-      "category": "humid",
-      "title": "탐사 빛차단 뽁뽁이 단열시트",
-      "model": "1m x 2.2m · 3개",
-      "summary": "물만 뿌려 붙이는 무점착 단열시트 · 빛차단 암막 · 3개입 · 리뷰 7,149개",
-      "price": 11990,
-      "originalPrice": 13990,
-      "discount": 14,
-      "shipping": "로켓배송",
-      "rating": 5.0,
-      "reviews": 7149,
-      "thumb": "assets/ep04.jpg",
-      "url": "https://link.coupang.com/a/i6pKK1d51o",
-      "tags": [
-        "단열시트",
-        "뽁뽁이",
-        "창문단열",
-        "결로방지",
-        "겨울자취",
-        "원룸겨울"
-      ],
-      "addedAt": "2026-11-30"
-    },
-    {
-      "id": "ep03",
-      "ep": 3,
-      "category": "clean",
-      "title": "혼스 침구 청소기 5단계 알러지케어",
-      "model": "HSBC-1000 (화이트)",
-      "summary": "이불 위를 미는 침구 청소기 · UV 램프·50도 열풍·헤파필터 · 먼지통 물세척 · 리뷰 6,699개",
-      "price": 39900,
-      "originalPrice": 57900,
-      "discount": 31,
-      "shipping": "로켓배송",
-      "rating": 4.5,
-      "reviews": 6699,
-      "thumb": "assets/ep03.jpg",
-      "url": "https://link.coupang.com/a/i6pGjb8FCS",
-      "tags": [
-        "침구청소기",
-        "이불청소기",
-        "자취템",
-        "원룸가전",
-        "겨울청소",
-        "침구관리"
-      ],
-      "addedAt": "2026-11-30"
-    },
-    {
-      "id": "ep02",
-      "ep": 2,
-      "category": "humid",
-      "title": "에어보나 판넬식 접이식 파티션 히터",
-      "model": "AB-992PH",
-      "summary": "3면 펠트 패널 접이식 · 무풍 4단 온도조절 · 165W · 무릎담요 구성 · 리뷰 2,216개",
-      "price": 38530,
-      "originalPrice": 140000,
-      "discount": 72,
-      "shipping": "로켓배송",
-      "rating": 5.0,
-      "reviews": 2216,
-      "thumb": "assets/ep02.jpg",
-      "url": "https://link.coupang.com/a/i6bvHjKDRs",
-      "tags": [
-        "파티션히터",
-        "접이식히터",
-        "책상히터",
-        "발난로",
-        "무풍히터",
-        "사무실히터",
-        "겨울필수템"
-      ],
-      "addedAt": "2026-11-30"
-    },
-    {
-      "id": "ep01",
-      "ep": 1,
-      "category": "humid",
-      "title": "홈플래닛 초음파 가습기 2L",
-      "model": "H1008A1",
-      "summary": "2L 대용량 16시간 가습 · 간편세척 · 무드등 · 리뷰 8,040개",
-      "price": 24990,
-      "originalPrice": 32800,
-      "discount": 23,
-      "shipping": "로켓배송",
-      "rating": 4.6,
-      "reviews": 8040,
-      "thumb": "assets/ep01.jpg",
-      "url": "https://link.coupang.com/a/i54a5Eq0GW",
-      "tags": [
-        "가습기",
-        "초음파가습기",
-        "원룸가습기",
-        "겨울가습기",
-        "자취템"
-      ],
-      "addedAt": "2026-11-30"
-    }
-  ]
+  {
+   "id": "warm",
+   "label": "겨울 난방"
+  },
+  {
+   "id": "humid",
+   "label": "가습·계절"
+  },
+  {
+   "id": "kitchen",
+   "label": "주방"
+  },
+  {
+   "id": "clean",
+   "label": "청소·수납"
+  },
+  {
+   "id": "living",
+   "label": "생활잡화"
+  },
+  {
+   "id": "health",
+   "label": "건강·케어"
+  },
+  {
+   "id": "desk",
+   "label": "직장인 데스크"
+  },
+  {
+   "id": "car",
+   "label": "차량·겨울"
+  },
+  {
+   "id": "light",
+   "label": "조명·무드"
+  }
+ ],
+ "items": [
+  {
+   "id": "ep18",
+   "ep": 18,
+   "category": "warm",
+   "title": "듀플렉스 히팅 전기요 SS",
+   "model": "아이보리 · SS 1050 x 1800 mm · 150W",
+   "summary": "온도 9단계 · 15시간 자동 종료 · 조절기 분리 세탁 · 과열 방지 · 리뷰 2,144",
+   "price": 52600,
+   "originalPrice": 192000,
+   "discountRate": 72,
+   "shipping": "내일 새벽 도착 · 무료배송",
+   "reviews": 2144,
+   "rating": 5.0,
+   "thumb": "assets/ep18.jpg",
+   "url": "https://link.coupang.com/a/jcq6ucp4AS",
+   "tags": [
+    "전기요",
+    "전기장판",
+    "겨울침구",
+    "듀플렉스",
+    "오늘의생활픽"
+   ],
+   "addedAt": "2026-12-04"
+  },
+  {
+   "id": "ep17",
+   "ep": 17,
+   "category": "kitchen",
+   "title": "쿠첸 5L 에어프라이어 COV-D050G",
+   "model": "COV-D050G · 그레이 · 5L 사각 바스켓",
+   "summary": "360도 고속 순환 · 80~200℃ · 1~60분 다이얼 · 통닭 한 마리 · 리뷰 2,918",
+   "price": 69000,
+   "originalPrice": 125820,
+   "discountRate": 45,
+   "shipping": "내일 도착",
+   "reviews": 2918,
+   "rating": 5.0,
+   "thumb": "assets/ep17.jpg",
+   "url": "https://link.coupang.com/a/jb4LOKvTsy",
+   "tags": [
+    "에어프라이어",
+    "쿠첸에어프라이어",
+    "통닭",
+    "자취요리",
+    "오늘의생활픽"
+   ],
+   "addedAt": "2026-12-04"
+  },
+  {
+   "id": "ep14",
+   "ep": 14,
+   "category": "clean",
+   "title": "오아 클린스틱 핸디 무선 청소기 OA-CL010",
+   "model": "OA-CL010 · 화이트 · 핸디+스틱",
+   "summary": "사용시간 25분 · 소비전력 13.5W · 헤파필터 · 먼지통 분리 · 상품평 1,033",
+   "price": 72350,
+   "shipping": "무료배송",
+   "reviews": 1033,
+   "thumb": "assets/ep14.jpg",
+   "url": "https://link.coupang.com/a/jbnupxDpFA",
+   "tags": [
+    "무선청소기",
+    "핸디청소기",
+    "오아클린스틱",
+    "소파청소",
+    "자취템"
+   ],
+   "addedAt": "2026-12-03"
+  },
+  {
+   "id": "ep16",
+   "ep": 16,
+   "category": "humid",
+   "title": "BOACE 미니 가습기 벽난로 무드등 무소음 초음파 가습기",
+   "model": "HY05 · 무광 블랙",
+   "summary": "불멍 LED + 초음파 가습 · 리모컨·타이머 · 저소음 설계 · 리뷰 1,359",
+   "price": 33900,
+   "originalPrice": 100000,
+   "discount": 66,
+   "shipping": "무료배송",
+   "reviews": 1359,
+   "thumb": "assets/ep16.jpg",
+   "url": "https://link.coupang.com/a/jbpAzr9odg",
+   "tags": [
+    "불멍가습기",
+    "벽난로무드등",
+    "겨울가습기",
+    "불멍",
+    "오늘의생활픽"
+   ],
+   "addedAt": "2026-12-03"
+  },
+  {
+   "id": "ep15",
+   "ep": 15,
+   "category": "light",
+   "title": "자기부상 무드등 공중부양 조명 떠있는 전구 램프 (원형)",
+   "model": "원형 · 우드 베이스",
+   "summary": "전구가 공중에 떠서 회전 · 내리면 자석처럼 부착 · 무료배송 · 리뷰 12 · 만족도 100%",
+   "price": 53530,
+   "originalPrice": 53530,
+   "discount": 0,
+   "shipping": "무료배송",
+   "reviews": 12,
+   "thumb": "assets/ep15.jpg",
+   "url": "https://link.coupang.com/a/jbpijJq16q",
+   "tags": [
+    "자기부상무드등",
+    "떠있는전구",
+    "무드등",
+    "인테리어소품",
+    "오늘의생활픽"
+   ],
+   "addedAt": "2026-12-03"
+  },
+  {
+   "id": "ep13",
+   "ep": 13,
+   "category": "car",
+   "title": "아이리버 휴대용 엉뜨 USB 온열 전기방석 IHP-270U",
+   "model": "IHP-270U · 만다린오렌지 · 270×270mm",
+   "summary": "35/45/50/55도 4단계 온도조절 · 12시간·24시간 타이머 · USB 전원 · 상품평 474",
+   "price": 31200,
+   "originalPrice": 39800,
+   "discount": 21,
+   "shipping": "로켓배송",
+   "reviews": 474,
+   "thumb": "assets/ep13.jpg",
+   "url": "https://link.coupang.com/a/jbb0IQ8MfY",
+   "tags": [
+    "차량용온열방석",
+    "USB방석",
+    "아이리버",
+    "겨울차량템",
+    "출근길필수템"
+   ],
+   "addedAt": "2026-12-03"
+  },
+  {
+   "id": "ep12",
+   "ep": 12,
+   "category": "desk",
+   "title": "베이스어스 4세대 블루라이트차단 모니터 조명 스크린바",
+   "model": "i-wok 2 · 블랙 · 442mm",
+   "summary": "색온도 2,700~6,500K 3단계 · 터치식 밝기 조절 · 알루미늄 바디 · 리뷰 596",
+   "price": 49900,
+   "originalPrice": 69900,
+   "discount": 28,
+   "shipping": "무료배송",
+   "reviews": 596,
+   "thumb": "assets/ep12.jpg",
+   "url": "https://link.coupang.com/a/jaO5ELNy1Y",
+   "tags": [
+    "모니터조명",
+    "스크린바",
+    "직장인템",
+    "데스크테리어",
+    "베이스어스"
+   ],
+   "addedAt": "2026-12-03"
+  },
+  {
+   "id": "ep11",
+   "ep": 11,
+   "category": "health",
+   "title": "풀리오 목 어깨 두드림 온열 마사지기 V3",
+   "model": "N003 · 다크퍼플",
+   "summary": "주무름·두드림·반복 3가지 모드 · 온열 · 배터리 2,500mAh · 상품평 920",
+   "price": 117000,
+   "originalPrice": 266000,
+   "discount": 56,
+   "shipping": "로켓배송",
+   "reviews": 920,
+   "thumb": "assets/ep11.jpg",
+   "url": "https://link.coupang.com/a/japL9ZtgzI",
+   "tags": [
+    "목어깨마사지기",
+    "온열마사지기",
+    "건강케어",
+    "직장인템",
+    "출근템",
+    "풀리오"
+   ],
+   "addedAt": "2026-12-03"
+  },
+  {
+   "id": "ep10",
+   "ep": 10,
+   "category": "living",
+   "title": "필립스 핸디형 스팀다리미 1000 시리즈",
+   "model": "STH1000/10 · 혼합색상",
+   "summary": "900W · 물통 85ml · 옷걸이에 건 채로 스팀 · 리뷰 9,317",
+   "price": 35500,
+   "originalPrice": 64300,
+   "discount": 44,
+   "shipping": "로켓배송",
+   "reviews": 9317,
+   "thumb": "assets/ep10.jpg",
+   "url": "https://link.coupang.com/a/i89XmD4WCO",
+   "tags": [
+    "스팀다리미",
+    "핸디형다리미",
+    "필립스",
+    "출근룩",
+    "자취템",
+    "의류관리"
+   ],
+   "addedAt": "2026-12-02"
+  },
+  {
+   "id": "ep09",
+   "ep": 9,
+   "category": "living",
+   "title": "무타공 자석 2단 신발 정리대 40~73cm",
+   "model": "회색 · 40~73cm",
+   "summary": "철제 문에 자석으로 부착 · 길이 40~73cm 조절 · 2단 수납 · 리뷰 15",
+   "price": 12890,
+   "originalPrice": 29800,
+   "discount": 56,
+   "shipping": "무료배송",
+   "reviews": 15,
+   "thumb": "assets/ep09.jpg",
+   "url": "https://link.coupang.com/a/i89URppWP6",
+   "tags": [
+    "현관정리",
+    "신발정리대",
+    "무타공",
+    "자석정리함",
+    "원룸인테리어",
+    "수납"
+   ],
+   "addedAt": "2026-12-02"
+  },
+  {
+   "id": "ep08",
+   "ep": 8,
+   "category": "kitchen",
+   "title": "하늬홈 전동 자동 진공 쌀통 10kg",
+   "model": "투명 · 10kg",
+   "summary": "버튼 한 번에 진공 밀폐 · 10kg 수납 · 투명 뚜껑으로 잔량 확인 · 리뷰 90",
+   "price": 28900,
+   "originalPrice": 89900,
+   "discount": 67,
+   "shipping": "무료배송",
+   "reviews": 90,
+   "thumb": "assets/ep08.jpg",
+   "url": "https://link.coupang.com/a/i89Qx0IdNY",
+   "tags": [
+    "쌀통",
+    "진공쌀통",
+    "쌀보관",
+    "주방정리",
+    "자취템",
+    "밀폐용기"
+   ],
+   "addedAt": "2026-12-02"
+  },
+  {
+   "id": "ep07",
+   "ep": 7,
+   "category": "clean",
+   "title": "보아르 워시스핀C 욕실 무선 미니청소기",
+   "model": "VCL-031WH · 화이트",
+   "summary": "무선 전동 브러시 · 브러시 교체형 · 사용 4시간 / 충전 4시간 · 리뷰 912",
+   "price": 23910,
+   "originalPrice": 23910,
+   "discount": 0,
+   "shipping": "로켓배송",
+   "rating": 4.5,
+   "reviews": 912,
+   "thumb": "assets/ep07.jpg",
+   "url": "https://link.coupang.com/a/i89LwikfSu",
+   "tags": [
+    "욕실청소",
+    "줄눈청소",
+    "전동청소솔",
+    "무선청소기",
+    "자취템",
+    "욕실청소기"
+   ],
+   "addedAt": "2026-12-02"
+  },
+  {
+   "id": "ep06",
+   "ep": 6,
+   "category": "living",
+   "title": "보아르 슈즈쏙 신발 건조기",
+   "model": "VET-127WH · 화이트",
+   "summary": "신발 안에 꽂아두고 켜두는 건조봉 2개 · UV 램프 구조 · 접이식(95mm) · 소음 60dB · 리뷰 878개",
+   "price": 37900,
+   "originalPrice": 42900,
+   "discount": 11,
+   "shipping": "로켓배송",
+   "rating": 5.0,
+   "reviews": 878,
+   "thumb": "assets/ep06.jpg",
+   "url": "https://link.coupang.com/a/i7uKlXGBXg",
+   "tags": [
+    "신발건조기",
+    "운동화건조",
+    "젖은신발",
+    "접이식건조기",
+    "겨울운동화",
+    "자취템"
+   ],
+   "addedAt": "2026-12-01"
+  },
+  {
+   "id": "ep05",
+   "ep": 5,
+   "category": "living",
+   "title": "필립스 보풀제거기",
+   "model": "GC-026 · 블루",
+   "summary": "옷감 위를 밀면 보풀이 정리되는 보풀제거기 · 3중날 · 건전지식 · 옷감 전용 · 리뷰 42,668개",
+   "price": 14600,
+   "originalPrice": 25000,
+   "discount": 41,
+   "shipping": "로켓배송",
+   "rating": 4.5,
+   "reviews": 42668,
+   "thumb": "assets/ep05.jpg",
+   "url": "https://link.coupang.com/a/i7uJkQPGk8",
+   "tags": [
+    "보풀제거기",
+    "니트보풀",
+    "겨울옷관리",
+    "옷먼지",
+    "자취템",
+    "필립스"
+   ],
+   "addedAt": "2026-12-01"
+  },
+  {
+   "id": "ep04",
+   "ep": 4,
+   "category": "humid",
+   "title": "탐사 빛차단 뽁뽁이 단열시트",
+   "model": "1m x 2.2m · 3개",
+   "summary": "물만 뿌려 붙이는 무점착 단열시트 · 빛차단 암막 · 3개입 · 리뷰 7,149개",
+   "price": 11990,
+   "originalPrice": 13990,
+   "discount": 14,
+   "shipping": "로켓배송",
+   "rating": 5.0,
+   "reviews": 7149,
+   "thumb": "assets/ep04.jpg",
+   "url": "https://link.coupang.com/a/i6pKK1d51o",
+   "tags": [
+    "단열시트",
+    "뽁뽁이",
+    "창문단열",
+    "결로방지",
+    "겨울자취",
+    "원룸겨울"
+   ],
+   "addedAt": "2026-11-30"
+  },
+  {
+   "id": "ep03",
+   "ep": 3,
+   "category": "clean",
+   "title": "혼스 침구 청소기 5단계 알러지케어",
+   "model": "HSBC-1000 (화이트)",
+   "summary": "이불 위를 미는 침구 청소기 · UV 램프·50도 열풍·헤파필터 · 먼지통 물세척 · 리뷰 6,699개",
+   "price": 39900,
+   "originalPrice": 57900,
+   "discount": 31,
+   "shipping": "로켓배송",
+   "rating": 4.5,
+   "reviews": 6699,
+   "thumb": "assets/ep03.jpg",
+   "url": "https://link.coupang.com/a/i6pGjb8FCS",
+   "tags": [
+    "침구청소기",
+    "이불청소기",
+    "자취템",
+    "원룸가전",
+    "겨울청소",
+    "침구관리"
+   ],
+   "addedAt": "2026-11-30"
+  },
+  {
+   "id": "ep02",
+   "ep": 2,
+   "category": "humid",
+   "title": "에어보나 판넬식 접이식 파티션 히터",
+   "model": "AB-992PH",
+   "summary": "3면 펠트 패널 접이식 · 무풍 4단 온도조절 · 165W · 무릎담요 구성 · 리뷰 2,216개",
+   "price": 38530,
+   "originalPrice": 140000,
+   "discount": 72,
+   "shipping": "로켓배송",
+   "rating": 5.0,
+   "reviews": 2216,
+   "thumb": "assets/ep02.jpg",
+   "url": "https://link.coupang.com/a/i6bvHjKDRs",
+   "tags": [
+    "파티션히터",
+    "접이식히터",
+    "책상히터",
+    "발난로",
+    "무풍히터",
+    "사무실히터",
+    "겨울필수템"
+   ],
+   "addedAt": "2026-11-30"
+  },
+  {
+   "id": "ep01",
+   "ep": 1,
+   "category": "humid",
+   "title": "홈플래닛 초음파 가습기 2L",
+   "model": "H1008A1",
+   "summary": "2L 대용량 16시간 가습 · 간편세척 · 무드등 · 리뷰 8,040개",
+   "price": 24990,
+   "originalPrice": 32800,
+   "discount": 23,
+   "shipping": "로켓배송",
+   "rating": 4.6,
+   "reviews": 8040,
+   "thumb": "assets/ep01.jpg",
+   "url": "https://link.coupang.com/a/i54a5Eq0GW",
+   "tags": [
+    "가습기",
+    "초음파가습기",
+    "원룸가습기",
+    "겨울가습기",
+    "자취템"
+   ],
+   "addedAt": "2026-11-30"
+  }
+ ]
 }
