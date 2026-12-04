@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-04T22:30:00+09:00",
+ "updatedAt": "2026-12-05T08:50:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -55,6 +55,29 @@
   }
  ],
  "items": [
+  {
+   "id": "ep20",
+   "ep": 20,
+   "category": "clean",
+   "title": "틴도우 스마트 물걸레 로봇청소기",
+   "model": "BR151 · 화이트 · 자동충전 · 1년 보증",
+   "summary": "흡입 겸 물걸레 · 물통 230ml · 자동충전 · 앱과 리모컨 조작 · 상품평 3,786",
+   "price": 127900,
+   "originalPrice": 229900,
+   "discountRate": 44,
+   "shipping": "내일 새벽 도착 · 무료배송",
+   "reviews": 3786,
+   "thumb": "assets/ep20.jpg",
+   "url": "https://link.coupang.com/a/jdJBSie5Tw",
+   "tags": [
+    "로봇청소기",
+    "물걸레로봇청소기",
+    "틴도우",
+    "연말대청소",
+    "오늘의생활픽"
+   ],
+   "addedAt": "2026-12-05"
+  },
   {
    "id": "ep19",
    "ep": 19,
