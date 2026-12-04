@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-04T14:00:00+09:00",
+ "updatedAt": "2026-12-04T22:30:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -48,9 +48,36 @@
   {
    "id": "light",
    "label": "조명·무드"
+  },
+  {
+   "id": "oral",
+   "label": "구강·퍼스널케어"
   }
  ],
  "items": [
+  {
+   "id": "ep19",
+   "ep": 19,
+   "category": "oral",
+   "title": "필립스 소닉케어 무선 파워플로서 3000 구강세정기",
+   "model": "HX3826/33 · 블랙 · 휴대용",
+   "summary": "물통 250ml · 수압 3단계 · 맥동수압 · 노즐 1개 · 상품평 3,907",
+   "price": 109900,
+   "originalPrice": 207000,
+   "discountRate": 46,
+   "shipping": "내일 도착 · 무료배송",
+   "reviews": 3907,
+   "thumb": "assets/ep19.jpg",
+   "url": "https://link.coupang.com/a/jc1dtBKQuq",
+   "tags": [
+    "구강세정기",
+    "물치실",
+    "필립스소닉케어",
+    "파워플로서",
+    "오늘의생활픽"
+   ],
+   "addedAt": "2026-12-04"
+  },
   {
    "id": "ep18",
    "ep": 18,
