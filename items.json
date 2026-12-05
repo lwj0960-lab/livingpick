@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-05T08:50:00+09:00",
+ "updatedAt": "2026-12-05T13:55:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -55,6 +55,29 @@
   }
  ],
  "items": [
+  {
+   "id": "ep21",
+   "ep": 21,
+   "category": "desk",
+   "title": "로지텍 리프트 버티컬 인체공학 무선 마우스",
+   "model": "LIFT VERTICAL (MR0094) · 그래파이트 · 로지텍코리아 정품",
+   "summary": "57° 수직 그립 · 400~4,000DPI · 무소음 클릭 · 블루투스와 Logi Bolt · 기기 3대 전환 · 배터리 최대 24개월 · 상품평 9,947",
+   "price": 64800,
+   "originalPrice": 64800,
+   "discountRate": 0,
+   "shipping": "내일 새벽 도착 · 무료배송",
+   "reviews": 9947,
+   "thumb": "assets/ep21.jpg",
+   "url": "https://link.coupang.com/a/jd52JK9thk",
+   "tags": [
+    "버티컬마우스",
+    "로지텍리프트",
+    "손목마우스",
+    "사무실꿀템",
+    "오늘의생활픽"
+   ],
+   "addedAt": "2026-12-05"
+  },
   {
    "id": "ep20",
    "ep": 20,
