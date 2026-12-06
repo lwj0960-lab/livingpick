@@ -64,6 +64,30 @@
  ],
  "items": [
   {
+   "id": "ep25",
+   "ep": 25,
+   "category": "kitchen",
+   "title": "쿠킨 통주물 와이드그릴 48cm (KEG-CK480CP)",
+   "model": "KEG-CK480CP · 48cm 와이드 · 철판+그릴 · 착탈식 온도조절기",
+   "summary": "가로 48cm 조리면 · 평철판과 줄무늬 그릴 · 1,300W 5단계 · 기름 유도 홈과 스테인리스 기름받이 · 상품평 3,067",
+   "price": 33340,
+   "originalPrice": 79800,
+   "discountRate": 58,
+   "discount": 58,
+   "shipping": "무료배송·무료반품",
+   "reviews": 3067,
+   "thumb": "assets/ep25.jpg",
+   "url": "https://link.coupang.com/a/jgaB6wM7Zk",
+   "tags": [
+    "전기그릴",
+    "쿠킨전기그릴",
+    "삼겹살불판",
+    "가정용전기그릴",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-06"
+  },
+  {
    "id": "ep24",
    "ep": 24,
    "category": "bathroom",
