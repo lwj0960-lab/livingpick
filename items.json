@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-06",
+ "updatedAt": "2026-12-07",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -63,6 +63,30 @@
   }
  ],
  "items": [
+  {
+   "id": "ep26",
+   "ep": 26,
+   "category": "health",
+   "title": "듀플렉스 쎄라아이 무선 온열 눈마사지기 (DP-EM50)",
+   "model": "DP-EM50 · 무선(내장 배터리) · 온열 · 자동 코스 3개 · 스피커 내장",
+   "summary": "온열과 자동 코스 3개, 스피커 내장 · 상품평 7,970 · 만족도 최고 77％ · 한 달 1,000명 이상 구매",
+   "price": 32500,
+   "originalPrice": 113000,
+   "discountRate": 71,
+   "discount": 71,
+   "shipping": "무료배송·무료반품",
+   "reviews": 7970,
+   "thumb": "assets/ep26.jpg",
+   "url": "https://link.coupang.com/a/jg3alz9Kg0",
+   "tags": [
+    "눈마사지기",
+    "듀플렉스",
+    "쎄라아이",
+    "온열안마기",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-07"
+  },
   {
    "id": "ep25",
    "ep": 25,
