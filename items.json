@@ -60,9 +60,37 @@
   {
    "id": "bathroom",
    "label": "욕실·위생"
+  },
+  {
+   "id": "beauty",
+   "label": "미용·뷰티"
   }
  ],
  "items": [
+  {
+   "id": "ep27",
+   "ep": 27,
+   "category": "beauty",
+   "title": "유닉스 에어스피더 BLDC 드라이기 (UN-A7610, 베이지)",
+   "model": "UN-A7610 · 1600W BLDC · 360g(코드·노즐 제외) · 풍속·풍온 각 3단 · 자석 노즐",
+   "summary": "1600W BLDC · 무게 360g · 풍속·풍온 각 3단 · 상품평 1,996 · 만족도 최고 87％ · 소음 '보통' 56％",
+   "price": 59900,
+   "originalPrice": 119000,
+   "discountRate": 49,
+   "discount": 49,
+   "shipping": "무료배송·무료반품",
+   "reviews": 1996,
+   "thumb": "assets/ep27.jpg",
+   "url": "https://link.coupang.com/a/jhsx2RUpJk",
+   "tags": [
+    "헤어드라이기",
+    "BLDC드라이기",
+    "유닉스",
+    "에어스피더",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-07"
+  },
   {
    "id": "ep26",
    "ep": 26,
