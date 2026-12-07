@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-07",
+ "updatedAt": "2026-12-08",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -67,6 +67,30 @@
   }
  ],
  "items": [
+  {
+   "id": "ep29",
+   "ep": 29,
+   "category": "living",
+   "title": "리빙톤 정리왕 무선 미니펌프 압축팩 세트 (옷걸이 5 + 이불 4 + 핸디 10 = 19팩)",
+   "model": "GR-107C2 · 무선 미니펌프 1개 · 옷걸이형 5p · 이불형 4p · 핸디형 10p · KC R-R-da4-GR-107C2",
+   "summary": "무선 미니펌프 · 19팩 구성 · 상품평 507 · 만족도 최고 57％ · 단점: 며칠 뒤 다시 부풀어 재압축 필요",
+   "price": 29800,
+   "originalPrice": 59800,
+   "discountRate": 50,
+   "discount": 50,
+   "shipping": "무료배송 · 내일(12/9) 도착",
+   "reviews": 507,
+   "thumb": "assets/ep29.jpg",
+   "url": "https://link.coupang.com/a/jiIrrXG7um",
+   "tags": [
+    "압축팩",
+    "패딩정리",
+    "옷장정리",
+    "리빙톤",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-08"
+  },
   {
    "id": "ep28",
    "ep": 28,
