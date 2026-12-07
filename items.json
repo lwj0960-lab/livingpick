@@ -68,6 +68,30 @@
  ],
  "items": [
   {
+   "id": "ep28",
+   "ep": 28,
+   "category": "car",
+   "title": "벤딕트 자동차 타이어 무선 공기압 주입기 (7500mAh, 60cm 양방향 노즐)",
+   "model": "VDT-GA01W · 7,500mAh · 유무선(시거잭) 겸용 · 60cm 양방향 노즐 · 압력 도달 시 자동 정지",
+   "summary": "7,500mAh · 유무선 겸용 · 60cm 양방향 노즐 · 상품평 2,974 · 만족도 최고 86％ · 단점: 작동 소음",
+   "price": 44530,
+   "originalPrice": 59000,
+   "discountRate": 24,
+   "discount": 24,
+   "shipping": "로켓 무료배송·무료반품",
+   "reviews": 2974,
+   "thumb": "assets/ep28.jpg",
+   "url": "https://link.coupang.com/a/jhPqved7TM",
+   "tags": [
+    "타이어공기압",
+    "공기압주입기",
+    "벤딕트",
+    "차량용품",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-07"
+  },
+  {
    "id": "ep27",
    "ep": 27,
    "category": "beauty",
