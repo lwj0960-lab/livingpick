@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-08",
+ "updatedAt": "2026-12-09",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -67,6 +67,30 @@
   }
  ],
  "items": [
+  {
+   "id": "ep33",
+   "ep": 33,
+   "category": "warm",
+   "title": "알로코리아 알밤 손난로 보조배터리 + C타입 케이블 세트 (WM503, 베이지)",
+   "model": "86x80x36.5mm · 소비전력 10.5W · 충전식 손난로 + 보조배터리 · C타입 케이블 포함 · KC 인증",
+   "summary": "겨울 손난로 · 상품평 1,483 · 만족도 '최고' 87％ · 한 달 2,000명 이상 구매 · 단점: 배터리 용량 표기 없음, 본체 1개 구성, 베이지 1색",
+   "price": 25010,
+   "originalPrice": 86330,
+   "discountRate": 71,
+   "discount": 71,
+   "shipping": "로켓배송 · 무료배송 · 무료반품",
+   "reviews": 1483,
+   "thumb": "assets/ep33.jpg",
+   "url": "https://link.coupang.com/a/jknjBkW64i",
+   "tags": [
+    "겨울손난로",
+    "보조배터리",
+    "알로코리아",
+    "귀여운손난로",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-09"
+  },
   {
    "id": "ep32",
    "ep": 32,
