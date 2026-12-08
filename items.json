@@ -68,6 +68,30 @@
  ],
  "items": [
   {
+   "id": "ep32",
+   "ep": 32,
+   "category": "light",
+   "title": "이플린 크리스마스 무드등 우드집 트리, 선물상자 풀세트 (웜우드, 18x8x20cm)",
+   "model": "웜우드 · 18x8x20cm · 구성 8종 · 전구 포함 · 건전지 전원 · On/Off 버튼",
+   "summary": "크리스마스 무드등 · 상품평 1,188 · 만족도 '최고' 76％ · 선물상자 포함 · 단점: DIY 조립 필요, 18cm 미니 사이즈, 색상 1종",
+   "price": 20400,
+   "originalPrice": 34900,
+   "discountRate": 41,
+   "discount": 41,
+   "shipping": "무료배송 · 12/10 도착 예정",
+   "reviews": 1188,
+   "thumb": "assets/ep32.jpg",
+   "url": "https://link.coupang.com/a/jjvJ2JmULc",
+   "tags": [
+    "크리스마스무드등",
+    "우드집무드등",
+    "크리스마스선물",
+    "미니트리",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-08"
+  },
+  {
    "id": "ep31",
    "ep": 31,
    "category": "warm",
