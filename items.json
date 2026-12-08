@@ -68,6 +68,30 @@
  ],
  "items": [
   {
+   "id": "ep31",
+   "ep": 31,
+   "category": "warm",
+   "title": "홈플래닛 PTC 타워 리모컨 온풍기 (DQ2133R, 화이트)",
+   "model": "DQ2133R · PTC 히터 · 리모컨 · 타이머 · 좌우 회전 · 풍량 조절 · KC HU07772-21025A",
+   "summary": "겨울 보조난방 · 상품평 7,150 · 만족도 최고 75％ · 한 달 4,000명 이상 구매 · 단점: 넓은 거실 전체용 아님, 팬 소음 '보통' 40％",
+   "price": 39990,
+   "originalPrice": 111000,
+   "discountRate": 63,
+   "discount": 63,
+   "shipping": "무료배송 · 무료반품 · 내일(12/9) 도착",
+   "reviews": 7150,
+   "thumb": "assets/ep31.jpg",
+   "url": "https://link.coupang.com/a/jjuo7xtrOu",
+   "tags": [
+    "온풍기",
+    "겨울난방",
+    "보조난방",
+    "가성비온풍기",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-08"
+  },
+  {
    "id": "ep30",
    "ep": 30,
    "category": "desk",
