@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-09T16:05:00+09:00",
+ "updatedAt": "2026-12-10T09:05:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -67,6 +67,32 @@
   }
  ],
  "items": [
+  {
+   "id": "ep36",
+   "ep": 36,
+   "category": "warm",
+   "title": "일월 워셔블 카본 온열 전기매트 체크 그레이 싱글 (IW-KM59S-A)",
+   "model": "싱글 90×180cm · 소비전력 59W · 카본 열선 · 조절기 분리 후 물세탁 · 15시간 타이머 · 과열방지 · 얇은 두께",
+   "summary": "보일러 대신 1인용 카본매트 · 정가 81,000원 → 37,900원(53％ 와우할인) · 상품평 5,215 · 별점 4.5 · 한 달 2,000명 이상 구매 · 59W×8시간×30일≈14.2kWh(1kWh 200원 가정 시 월 약 2,800원) · 단점: 뒷면 살짝 미끌, 싱글보다 살짝 작음, EMF 인증 없음",
+   "price": 37900,
+   "originalPrice": 81000,
+   "discountRate": 53,
+   "discount": 53,
+   "shipping": "로켓배송 · 무료배송 · 무료반품",
+   "reviews": 5215,
+   "thumb": "assets/ep36.jpg",
+   "url": "https://link.coupang.com/a/jl2PSqeD1w",
+   "tags": [
+    "탄소매트",
+    "전기매트",
+    "1인용전기장판",
+    "난방비절약",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-10",
+   "youtube": "https://youtube.com/shorts/tzBnEZt9Gfo",
+   "instagram": "https://www.instagram.com/p/DgvzorGBI0V/"
+  },
   {
    "id": "ep35",
    "ep": 35,
