@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-09T14:40:00+09:00",
+ "updatedAt": "2026-12-09T16:05:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -67,6 +67,34 @@
   }
  ],
  "items": [
+  {
+   "id": "ep35",
+   "ep": 35,
+   "category": "clean",
+   "title": "다이슨 스팟앤스크럽 Ai 로봇 청소기 일반형 (144385-01, 블랙+블루)",
+   "model": "무선 200분 · 충전 3시간 · 센서 24개·듀얼 레이저 LiDAR · 최대 60℃ 가온 물 세척 · 40mm 카펫 · 도킹 자동(먼지 비움·걸레 세척·급수·충전) · RB05-A · 2026년 1월 출시",
+   "summary": "다이슨 물걸레 로봇청소기 · 정가 1,690,000원 → 828,000원(51％) · 상품평 212 · 만족도 최고 83％ · 한 달 400명 이상 구매 · 쿠팡캐시 최대 308,280원(일부 고객 한정) · 단점: 80만 원대 고가, 상품평 적음, 도킹 자리·물통 직접 관리, 소모품 비용",
+   "price": 828000,
+   "originalPrice": 1690000,
+   "discountRate": 51,
+   "discount": 51,
+   "shipping": "로켓배송 · 무료배송 · 무료반품 · 내일 도착",
+   "reviews": 212,
+   "thumb": "assets/ep35.jpg",
+   "url": "https://link.coupang.com/a/jkPkvaIPXU",
+   "tags": [
+    "다이슨",
+    "다이슨로봇청소기",
+    "물걸레로봇청소기",
+    "스팟앤스크럽",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-09",
+   "youtube": "https://youtube.com/shorts/64lAp9QEFKY",
+   "instagram": "https://www.instagram.com/reel/Dgt_chktkfn/",
+   "threads": "https://www.threads.com/@livingpick_today/post/Dgt_1omEyZb",
+   "updatedAt": "2026-12-09T16:05:00+09:00"
+  },
   {
    "id": "ep34",
    "ep": 34,
