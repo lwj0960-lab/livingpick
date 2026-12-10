@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-10T09:05:00+09:00",
+ "updatedAt": "2026-12-11T08:50:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -67,6 +67,33 @@
   }
  ],
  "items": [
+  {
+   "id": "ep37",
+   "ep": 37,
+   "category": "humid",
+   "title": "한경희 초저소음 물멍 무드등 초음파 가습기 4L (HAAN-HD700M, 화이트)",
+   "model": "4L · 시간당 최대 250ml · 25W · 25dB · 약하게 최대 40시간 · 204×196×318mm · 상부 급수 · 다이얼 분무량 조절 · 분무구 360도 회전 · 무드등 · 물부족 알림 · 보증 1년",
+   "summary": "겨울밤 건조할 때 침실용 · 정가 44,750원 → 29,890원(33％ 할인) · 상품평 4,468 · 별점 4.5 · 로켓배송 · 25W×10시간×30일≈7.5kWh(1kWh 200원 가정 시 월 약 1,500원) · 단점: 물통 끼우기 까다로움, 물 샘 개체 일부, 자동 습도조절·UV살균 없음",
+   "price": 29890,
+   "originalPrice": 44750,
+   "discountRate": 33,
+   "discount": 33,
+   "shipping": "로켓배송",
+   "reviews": 4468,
+   "thumb": "assets/ep37.jpg",
+   "url": "https://link.coupang.com/a/jnG9AnmJC8",
+   "tags": [
+    "물멍가습기",
+    "한경희가습기",
+    "원룸가습기",
+    "무드등",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-11",
+   "youtube": "https://youtube.com/shorts/D9cU46jxGBs",
+   "instagram": "https://www.instagram.com/p/DgyWxJHNBIl/",
+   "threads": "https://www.threads.com/@livingpick_today/post/DgyXGpqk-8o"
+  },
   {
    "id": "ep36",
    "ep": 36,
