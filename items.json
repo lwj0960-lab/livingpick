@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-11T08:50:00+09:00",
+ "updatedAt": "2026-12-11T14:45:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -32,6 +32,10 @@
   {
    "id": "living",
    "label": "생활잡화"
+  },
+  {
+   "id": "tool",
+   "label": "공구·DIY"
   },
   {
    "id": "health",
@@ -67,6 +71,33 @@
   }
  ],
  "items": [
+  {
+   "id": "ep38",
+   "ep": 38,
+   "category": "tool",
+   "title": "보쉬 충전 USB 자동 드릴 드라이버 GO 3 (0 601 9H2 240, 2.0Ah)",
+   "model": "3.6V·2.0Ah 내장 배터리 · 최대 토크 5Nm(하드)/2.5Nm(소프트) · 7단 토크+MAX 모드 · 무부하 360rpm · 0.32kg · 192×41×41mm · 최대 나사 지름 5mm · USB-C 충전 약 2시간(5V 1A) · LED 링 · 전자 브레이크 · 구성: 본체·8PCS 비트·익스텐션 비트 홀더·USB-C 케이블·미니 케이스(어댑터 미포함)",
+   "summary": "가구 조립·간단한 나사 작업용 · 정가 107,000원 → 44,030원(58％ 할인) · 상품평 979 · 한 달간 1,000명 이상 구매 · 로켓배송 새벽도착 · 단점: 충전 중 사용 불가, 5V 1A 어댑터 별도, 최대 나사 5mm라 벽 타공 불가, 토크 단계 숫자는 Nm 값 아님",
+   "price": 44030,
+   "originalPrice": 107000,
+   "discountRate": 58,
+   "discount": 58,
+   "shipping": "로켓배송",
+   "reviews": 979,
+   "thumb": "assets/ep38.jpg",
+   "url": "https://link.coupang.com/a/jn3seg7b5M",
+   "tags": [
+    "보쉬GO3",
+    "전동드라이버",
+    "가구조립",
+    "자취템",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-11",
+   "youtube": "https://youtube.com/shorts/4sjEd5tyaEw",
+   "instagram": "https://www.instagram.com/p/Dgy67NahXA-/",
+   "threads": "https://www.threads.com/@livingpick_today/post/Dgy7S-nE3Gp"
+  },
   {
    "id": "ep37",
    "ep": 37,
