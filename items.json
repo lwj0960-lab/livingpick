@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T19:55:37+09:00",
+  "updatedAt": "2026-12-12T08:40:39+09:00",
   "channel": {
     "name": "오늘의 생활픽",
     "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -72,9 +72,40 @@
     {
       "id": "beauty",
       "label": "미용·뷰티"
+    },
+    {
+      "id": "camera",
+      "label": "카메라·취미"
     }
   ],
   "items": [
+    {
+      "id": "ep40",
+      "ep": 40,
+      "category": "camera",
+      "title": "코닥 일회용 플래쉬 카메라 FUNSAVER 39, 펀세이버 39 (1개)",
+      "model": "39컷 · ISO 800 컬러 네거티브 · 고정 초점 1m~ · 플래시 1.2~3.5m · 로켓배송",
+      "summary": "연말 모임·선물용 일회용 필름카메라 · 29,930원(정가와 같은 가격, 할인 표기 없음) · 한 컷 767원(29,930÷39) · 상품평 5,551개 · 쿠팡 표시 별점 5.0 · 로켓배송 · 최대적립 1,496원 · 최근 3주 평균 30,367원보다 1% 저렴, 역대 최저 14,880원 · 아쉬운 점: 현상·스캔 비용 별도, 고정 초점·플래시 사거리 1.2~3.5m 이탈 시 실패, 색상·옵션 선택 없음, 지금이 역대 최저가는 아님",
+      "price": 29930,
+      "originalPrice": 29930,
+      "discountRate": 0,
+      "discount": 0,
+      "shipping": "로켓배송",
+      "reviews": 5551,
+      "thumb": "assets/ep40.jpg",
+      "url": "https://link.coupang.com/a/jplQah3tuK",
+      "tags": [
+        "일회용카메라",
+        "코닥펀세이버",
+        "필름카메라",
+        "연말선물",
+        "쿠팡추천템"
+      ],
+      "addedAt": "2026-12-12",
+      "youtube": "https://youtube.com/shorts/AO4m8yzWNjE",
+      "instagram": "https://www.instagram.com/p/Dg07GseB4gG/",
+      "threads": "https://www.threads.com/@livingpick_today/post/Dg07b-EE84-"
+    },
     {
       "id": "ep39",
       "ep": 39,
