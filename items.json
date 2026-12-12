@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-12T14:50:00+09:00",
+ "updatedAt": "2026-12-12T19:57:12+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -79,6 +79,33 @@
   }
  ],
  "items": [
+  {
+   "id": "ep42",
+   "ep": 42,
+   "category": "oral",
+   "title": "필립스 소닉케어 3100 시리즈 전동칫솔 HX4031/32 (블랙)",
+   "model": "음파식 분당 31,000회 · 압력센서(진동 알림) · 강도 3단계 · 이지스타트 · 2분 스마트타이머·30초 구역 알림 · 1회 충전 최대 14일 · USB 스탠드 충전(어댑터 미포함) · 로켓배송",
+   "summary": "양치 습관용 음파 전동칫솔 · 49,000원(정가 80,000원, 38% 할인) · 상품평 13,182개 · 한 달간 3,000명 이상 구매 · 로켓배송 내일 도착 · 최대적립 490원 · 최근 3주 평균 53,840원, 역대 최저 46,550원(+2,450) · 단점: 어댑터·여분 칫솔모 별매, 진동 적응에 며칠, 모드 1종·케이스 없음",
+   "price": 49000,
+   "originalPrice": 80000,
+   "discountRate": 38,
+   "discount": 31000,
+   "shipping": "로켓배송",
+   "reviews": 13182,
+   "thumb": "assets/ep42.jpg",
+   "url": "https://link.coupang.com/a/jp7YWGtdkG",
+   "tags": [
+    "전동칫솔",
+    "필립스소닉케어",
+    "음파전동칫솔",
+    "HX4031",
+    "쿠팡추천템"
+   ],
+   "addedAt": "2026-12-12",
+   "youtube": "https://youtube.com/shorts/mw3peYrIbIM",
+   "instagram": "https://www.instagram.com/p/Dg2IT8GPvcG/",
+   "threads": "https://www.threads.com/@livingpick_today/post/Dg2IyfSk7qm"
+  },
   {
    "id": "ep41",
    "ep": 41,
