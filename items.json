@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-13T11:00:00+09:00",
+ "updatedAt": "2026-12-13T20:55:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -79,6 +79,33 @@
   }
  ],
  "items": [
+  {
+   "id": "ep44",
+   "ep": 44,
+   "category": "bathroom",
+   "title": "퓨어썸 필터 샤워기 (PURESOME 1세대, 1개, 혼합색상)",
+   "model": "지름 65mm × 길이 233mm · 원형 헤드 · 절수분사 · 벽면 장착 · 미세 세디먼트 필터 + 항균볼 · 필터 교체 권장 1인 2~3개월 · 로켓배송",
+   "summary": "샤워기 헤드만 바꿔도 물이 필터를 한 번 거쳐 나오는 제품 · 19,900원(정가 40,000원, 50% 할인) · 상품평 25,685개 · 평점 4.7 · 한 달 2,000명 이상 구매 · 로켓배송 내일(12/14) 새벽 7시 전 도착 · 로우차트 관측 최저가(관측 최고 25,900원) · 단점: 여분 필터 별매, 수압이 세서 따갑다는 후기, 잔류염소 제거 안 됨, 색상 랜덤",
+   "price": 19900,
+   "originalPrice": 40000,
+   "discountRate": 50,
+   "discount": 20100,
+   "shipping": "로켓배송",
+   "reviews": 25685,
+   "thumb": "assets/ep44.jpg",
+   "url": "https://link.coupang.com/a/jrNnMSH27M",
+   "tags": [
+    "필터샤워기",
+    "샤워기헤드",
+    "녹물필터",
+    "수압",
+    "욕실템"
+   ],
+   "addedAt": "2026-12-13",
+   "youtube": "https://youtube.com/shorts/lmvnolX1GgI",
+   "instagram": "https://www.instagram.com/reel/Dg4tu-axcsV/",
+   "threads": "https://www.threads.com/@livingpick_today/post/Dg4t_Lyk2CS"
+  },
   {
    "id": "ep43",
    "ep": 43,
