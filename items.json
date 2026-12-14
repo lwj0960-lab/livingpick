@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-14T21:20:00+09:00",
+ "updatedAt": "2026-12-15T08:57:13+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -83,6 +83,33 @@
   }
  ],
  "items": [
+  {
+   "id": "ep47",
+   "ep": 47,
+   "category": "light",
+   "title": "에이런 크리스마스 오르골 워터볼 스노우볼 투명아치 (소 / 눈 내리는 마을)",
+   "model": "흰색 랜턴형 투명 돔 · 눈 내리는 마을·트리·집 구성 · 안쪽 LED 점등 · 오르골(돌리면 소리) · 화이트 · 무료배송·무료반품",
+   "summary": "크리스마스 열흘 전 창가를 채우는 오르골 워터볼 · 32,800원(정가 69,000원, 52% 할인, 쿠폰 적용가 · 파트너스 표기 33,800원) · 상품평 537개·평점 5.0 · 무료배송 12/15(화) 도착 · 로우차트(12/15) 현재가가 관측 최저·관측 최고 34,800원 · 단점: 크리스마스 시즌 한정 소품, 할인 폭 체감 작음, 크기·무게·전원 방식은 판매 페이지 고시정보 확인",
+   "price": 32800,
+   "originalPrice": 69000,
+   "discountRate": 52,
+   "discount": 36200,
+   "shipping": "무료배송",
+   "reviews": 537,
+   "thumb": "assets/ep47.jpg",
+   "url": "https://link.coupang.com/a/juk4ox82IC",
+   "tags": [
+    "스노우볼",
+    "오르골",
+    "크리스마스소품",
+    "크리스마스선물",
+    "쿠팡추천템"
+   ],
+   "addedAt": "2026-12-15",
+   "youtube": "https://youtube.com/shorts/h8MdSHkgkz8",
+   "instagram": "https://www.instagram.com/p/Dg8rZFVBThD/",
+   "threads": "https://www.threads.com/@livingpick_today/post/Dg8rvcECpCL"
+  },
   {
    "id": "ep46",
    "ep": 46,
