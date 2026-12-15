@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-15T20:55:00+09:00",
+ "updatedAt": "2026-12-16T09:55:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -83,6 +83,35 @@
   }
  ],
  "items": [
+  {
+   "id": "ep49",
+   "ep": 49,
+   "category": "desk",
+   "title": "레고 보태니컬 10349 봄날의 햇살 (정품 LEGO, 혼합색상, 1개)",
+   "model": "217피스 · 9세 이상 · 2025년 6월 출시 · 아기 용혈수(높이 12cm·폭 8cm) · 아기 필레아(높이 7cm·폭 9cm) · 노랑·파랑 화분 2개(서로 바꿔 끼울 수 있음) · 로켓배송",
+   "summary": "물 안 줘도 되는 표정 화분 두 개 · 24,390원(레고 공식몰 31,900원보다 7,510원 낮음, 로우차트 12/16 관측 · 파트너스 링크생성 표기는 26,900원·15%) · 최대적립 1,151원 · 상품평 340개·평점 5.0 · 단점: 217피스 직접 조립, 생화 아님, 관측 최저 21,120원보다 3,270원 높음(3주 평균 23,650원)",
+   "price": 24390,
+   "originalPrice": 31900,
+   "discountRate": 23,
+   "discount": 7510,
+   "shipping": "로켓배송",
+   "reviews": 340,
+   "thumb": "assets/ep49.jpg",
+   "url": "https://link.coupang.com/a/jvZO4Eelcy",
+   "source": "coupang",
+   "createdAt": "2026-12-16T09:30:00+09:00",
+   "tags": [
+    "레고",
+    "레고보태니컬",
+    "레고꽃",
+    "데스크테리어",
+    "선물추천"
+   ],
+   "addedAt": "",
+   "youtube": "https://youtube.com/shorts/s03OzTQOX3o",
+   "instagram": "https://www.instagram.com/p/Dg_QBJ9Bp5c/",
+   "threads": "https://www.threads.com/@livingpick_today/post/Dg_Qfufk2tr"
+  },
   {
    "id": "ep48",
    "ep": 48,
