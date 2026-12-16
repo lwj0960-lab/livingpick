@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-16T09:55:00+09:00",
+ "updatedAt": "2026-12-16T20:05:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -83,6 +83,35 @@
   }
  ],
  "items": [
+  {
+   "id": "ep50",
+   "ep": 50,
+   "category": "living",
+   "title": "QCY 블루투스 이어폰 QCY-T13 APP (화이트·블랙·퍼플, 1개)",
+   "model": "블루투스 5.1 · 10m · IPX5 · 7.2mm 다이내믹 드라이버 · AAC/SBC · 마이크 4개·통화 ENC(ANC 없음) · 이어폰 단독 8시간·케이스 포함 최대 40시간 · 케이스 380mAh·Type-C · 5분 충전≈1시간 재생 · 터치 컨트롤 · QCY 앱 지원 · 로켓배송",
+   "summary": "후기 42,602개·평점 4.7 이어폰 · 22,640원(로우차트 12/16 관측, 전일 −20원) · 정가 80,670원 표기 기준 72% 할인 · 최대적립 1,132원 · 12/15 골드박스 와우회원가 20,390원(일반 22,660원) · 가격 이력: 관측 최저 19,460원·최고 25,300원·3주 평균 22,659원(지금 평균 수준) · 단점: 노이즈 캔슬링 없음(ENC는 통화용), 블루투스 5.1, 일부 후기 연결 불안정",
+   "price": 22640,
+   "originalPrice": 80670,
+   "discountRate": 72,
+   "discount": 58030,
+   "shipping": "로켓배송",
+   "reviews": 42602,
+   "thumb": "assets/ep50.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6024220&pageKey=6572373138&itemId=14758141683&vendorItemId=78636438577",
+   "source": "coupang",
+   "createdAt": "2026-12-16T19:55:00+09:00",
+   "tags": [
+    "QCY",
+    "무선이어폰",
+    "가성비이어폰",
+    "블루투스이어폰",
+    "생활픽"
+   ],
+   "addedAt": "",
+   "youtube": "https://youtube.com/shorts/H9ox6GY_NVI",
+   "instagram": "https://www.instagram.com/p/DhAcRZgN_7F/",
+   "threads": "https://www.threads.com/@livingpick_today/post/DhAcfjNE2gH"
+  },
   {
    "id": "ep49",
    "ep": 49,
