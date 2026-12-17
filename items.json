@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-16T20:05:00+09:00",
+ "updatedAt": "2026-12-17T09:10:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -83,6 +83,31 @@
   }
  ],
  "items": [
+  {
+   "id": "ep51",
+   "ep": 51,
+   "category": "goods",
+   "title": "다다랜드 뚠빵한 카피바라 동물 인형 키링 (12cm, 오리튜브카피바라, 1개)",
+   "model": "12cm · 오리 튜브를 낀 갈색 카피바라 봉제 인형 키링 · 가방에 거는 고리 포함 · 로켓배송",
+   "summary": "상품평 3,517개·별점 5.0 카피바라 키링 · 2,950원(로우차트 12/17 관측) · 최대적립 148원 · 가격 이력: 관측 최저 2,500원·최고 3,450원·3주 평균 2,950원(지금 평균 수준, 최저가보다 450원 높음) · 단점: 재질·무게·세탁 여부 미확인, 12cm 손바닥 크기",
+   "price": 2950,
+   "reviews": 3517,
+   "thumb": "assets/ep51.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6024220&pageKey=7983834510&itemId=25010081005&vendorItemId=25010081005",
+   "source": "coupang",
+   "createdAt": "2026-12-17T08:46:00+09:00",
+   "tags": [
+    "카피바라키링",
+    "백꾸",
+    "가방꾸미기",
+    "크리스마스선물",
+    "생활픽"
+   ],
+   "addedAt": "",
+   "youtube": "https://youtube.com/shorts/5tyUqmVTj-g",
+   "instagram": "https://www.instagram.com/p/DhB1yrthHn6/",
+   "threads": "https://www.threads.com/@livingpick_today/post/DhB2ig_k5pN"
+  },
   {
    "id": "ep50",
    "ep": 50,
