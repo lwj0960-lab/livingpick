@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-17T09:10:00+09:00",
+ "updatedAt": "2026-12-17T19:55:02+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -83,6 +83,31 @@
   }
  ],
  "items": [
+  {
+   "id": "ep52",
+   "ep": 52,
+   "category": "kitchen",
+   "title": "네스프레소 에센자 미니 캡슐커피머신, C30, 화이트, 1개",
+   "model": "19bar · 물탱크 0.6L · 예열 25초 · 추출 2단계(에스프레소 40ml / 룽고 110ml) · 84×204×330mm · 2.3kg · 오리지널 캡슐 전용",
+   "summary": "상품평 3,564개·평점 5.0 · 139,730원(판매가 159,970원 표기·13% 할인, 로우차트 12/17) · 로켓배송·최대적립 6,986원 · 가격 이력: 관측 최저 124,620원·최고 177,400원·3주 평균 132,819원(지금은 평균보다 5% 비쌈) · 단점: 오리지널 캡슐 전용(버츄오 불가), 물탱크 0.6L",
+   "price": 139730,
+   "reviews": 3564,
+   "thumb": "assets/ep52.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6024220&pageKey=8262881871&itemId=23805464352&vendorItemId=23805464352",
+   "source": "coupang",
+   "createdAt": "2026-12-17T19:55:02+09:00",
+   "tags": [
+    "네스프레소",
+    "에센자미니",
+    "캡슐커피머신",
+    "홈카페",
+    "생활픽"
+   ],
+   "addedAt": "",
+   "youtube": "https://youtube.com/shorts/ubDrGnkPIOI",
+   "instagram": "https://www.instagram.com/p/DhDAU2lhTV-/",
+   "threads": "https://www.threads.com/@livingpick_today/post/DhDAnTIE_sm"
+  },
   {
    "id": "ep51",
    "ep": 51,
