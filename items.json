@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-17T19:55:02+09:00",
+ "updatedAt": "2026-12-18T10:05:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -83,6 +83,31 @@
   }
  ],
  "items": [
+  {
+   "id": "ep53",
+   "ep": 53,
+   "category": "living",
+   "title": "위더스 여성용 베어프렌즈 거실 털 슬리퍼, 아이보리, 1개",
+   "model": "겉감 합성섬유(나일론·폴리에스터) · 안감 털 · 사이즈 FREE(여성용) · 색상 4종(브라운·그레이·핑크·아이보리) · 겨울용 실내화",
+   "summary": "상품평 664개 · 5,900원(표시 정가 9,900원·40% 할인, 로우차트 12/18) · 로켓배송·최대적립 295원 · 한 달간 3,000명 이상 구매 표기 · 가격 이력: 관측 최저 5,900원(현재)·최고 12,000원·3주 평균 6,614원(지금이 평균보다 10% 저렴한 관측 최저가) · 단점: FREE 단일 사이즈(길이 선택 불가), 세탁법 미표기",
+   "price": 5900,
+   "reviews": 664,
+   "thumb": "assets/ep53.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6024220&pageKey=9074178337&itemId=26651885441&vendorItemId=26651885441",
+   "source": "coupang",
+   "createdAt": "2026-12-18T10:05:00+09:00",
+   "tags": [
+    "위더스",
+    "베어프렌즈",
+    "털슬리퍼",
+    "겨울실내화",
+    "생활픽"
+   ],
+   "addedAt": "",
+   "youtube": "https://youtube.com/shorts/60FeLuUkBS4",
+   "instagram": "https://www.instagram.com/p/DhEhMtshcZG/",
+   "threads": "https://www.threads.com/@livingpick_today/post/DhEhcqCCEg-"
+  },
   {
    "id": "ep52",
    "ep": 52,
