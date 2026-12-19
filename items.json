@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-19T09:40:00+09:00",
+ "updatedAt": "2026-12-19T20:17:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -80,9 +80,38 @@
   {
    "id": "air",
    "label": "공기·환기"
+  },
+  {
+   "id": "laundry",
+   "label": "빨래·건조"
   }
  ],
  "items": [
+  {
+   "id": "ep55",
+   "ep": 55,
+   "category": "laundry",
+   "title": "코멧 이동접이식 빨래건조대 특대형, 혼합색상, 1개 (6단)",
+   "model": "스테인리스 살대 · 3층 × 좌우 날개 = 6단 · 옷걸이용 사이드 날개 2개 · 바퀴 6개 · 이동·접이식 · 원터치 높이조절 · 조립 필요 · 접은 크기 약 85×12.5×145cm · 무게 약 3.5kg(노써치 표기) · 펼친 크기는 판매처 표기 차이(다나와 146×64×140.5cm / 노써치 145×64×145cm)",
+   "summary": "상품평 32,382개 · 별점 4.5 · 27,390원(정가 54,900원·50% 할인, 12/19) · 로켓배송·무료배송 · 가격 이력: 관측 최저 18,000원·최고 27,390원·최근 3주 평균 25,128원(평균보다 약 9% 비쌈) · 단점: 지금 평균보다 9% 비쌈, 접어도 85×12.5×145cm 자리 차지, 무거운 빨래 한쪽에 몰면 흔들 후기, 조립 필요, 하중 표기 없음",
+   "price": 27390,
+   "reviews": 32382,
+   "thumb": "assets/ep55.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6024220&pageKey=4852504331&itemId=6285244965",
+   "source": "coupang",
+   "createdAt": "2026-12-19T20:06:00+09:00",
+   "tags": [
+    "코멧",
+    "빨래건조대",
+    "6단빨래건조대",
+    "실내건조",
+    "생활픽"
+   ],
+   "addedAt": "",
+   "youtube": "https://youtube.com/shorts/ikipCfMSXBU",
+   "instagram": "https://www.instagram.com/p/DhIMc3TNFri/",
+   "threads": "https://www.threads.com/@livingpick_today/post/DhIMvRKE4gt"
+  },
   {
    "id": "ep54",
    "ep": 54,
