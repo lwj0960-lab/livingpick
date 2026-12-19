@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-18T10:05:00+09:00",
+ "updatedAt": "2026-12-19T09:40:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -83,6 +83,31 @@
   }
  ],
  "items": [
+  {
+   "id": "ep54",
+   "ep": 54,
+   "category": "camera",
+   "title": "해브유 180도 회전 화면 여행용 소형 디카, 민트, 1개",
+   "model": "2.4인치 180도 회전(플립) 화면 · 셀카 모드 · 4800만 화소·4K(제조사 표기) · 내장 플래시 · 배터리 800mAh(충전 1.5~2시간) · 140g · 117×64×29mm · 64GB microSD 카드·리더기·OTG 어댑터·USB 케이블·손목 스트랩 포함 · 색상 4종(화이트·핑크·민트·블랙)",
+   "summary": "상품평 732개 · 34,800원(표시 정가 58,500원·40% 할인, 12/19) · 로켓배송·최대적립 1,740원 · 가격 이력: 관측 최저 31,320원·최고 43,500원·최근 3주 평균 34,800원(지금은 평균 수준) · 단점: 입문용 토이카메라(전문가 기능 없음), 어두운 곳 촬영 한계, 배터리 사용 시간 미표기, 줌 표기 8배/18X 혼재",
+   "price": 34800,
+   "reviews": 732,
+   "thumb": "assets/ep54.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6024220&pageKey=8642621504&itemId=25082589464",
+   "source": "coupang",
+   "createdAt": "2026-12-19T09:05:00+09:00",
+   "tags": [
+    "해브유",
+    "회전화면디카",
+    "빈티지디카",
+    "토이카메라",
+    "생활픽"
+   ],
+   "addedAt": "",
+   "youtube": "https://youtube.com/shorts/g6enB608fzc",
+   "instagram": "https://www.instagram.com/p/DhHBExphTEK/",
+   "threads": "https://www.threads.com/@livingpick_today/post/DhHBlfVkyCe"
+  },
   {
    "id": "ep53",
    "ep": 53,
