@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-23T09:50:00+09:00",
+ "updatedAt": "2026-12-23T20:16:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -87,6 +87,33 @@
   }
  ],
  "items": [
+  {
+   "id": "ep63",
+   "ep": 63,
+   "category": "kitchen",
+   "title": "트루리빙 멀티 전동 다지기 2L 풀세트, TL-CP600F",
+   "model": "350W · 유리 용기 2L + 스테인리스 용기 2L(듀얼 용기) · 스테인리스 S자 4중 칼날(2단) · 거품기날 · 마늘박피기 · 스크래퍼 · 2단계 속도조절(1단 약·2단 강) · 2.58kg · 220×240×220mm · KC R-R-ZJP-FC-J21",
+   "summary": "30,420원(12/22~23 쿠팡 풀세트 옵션 · 로켓배송 · 외부 가격 추적 기준 · 정가·할인율·최대적립 미확인) · 상품평 2,912개(로우차트 12/22) · 평점 4.5(타이밍 2,530건 기준) · 가격 기록: 3주 평균 32,381원보다 약 6% 낮음 · 45일 평균 약 33,000원 · 관측 최저 약 28,900원(현재가 약 1,500원 높음) · 단점(후기 요약): 재료 적으면 덜 갈림, 유리 용기 무거움, 소음 보통, 조립 생소할 수 있음 · 주의: 칼날 세척 조심, 물 많으면 튈 수 있음, 사용 전 설명서 확인",
+   "price": 30420,
+   "reviews": 2912,
+   "thumb": "assets/ep63.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6024220&pageKey=5890449119&itemId=27585888800",
+   "source": "coupang",
+   "createdAt": "2026-12-23T20:04:00+09:00",
+   "tags": [
+    "트루리빙",
+    "전동다지기",
+    "야채다지기",
+    "마늘다지기",
+    "주방가전",
+    "주방템",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-23T20:16:00+09:00",
+   "youtube": "https://youtube.com/shorts/dewq6V300lo",
+   "threads": "https://www.threads.com/@livingpick_today/post/DhSfo6NE_K5",
+   "instagram": "https://www.instagram.com/livingpick_today/reel/DhSfP00hzJ4/"
+  },
   {
    "id": "ep62",
    "ep": 62,
