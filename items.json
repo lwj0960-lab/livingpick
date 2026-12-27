@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-26T20:30:00+09:00",
+ "updatedAt": "2026-12-27T14:20:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -87,6 +87,32 @@
   }
  ],
  "items": [
+  {
+   "id": "ep69",
+   "ep": 69,
+   "category": "light",
+   "title": "일광표 LED 무드등 스탠드 무선 버섯 조명, 민트",
+   "model": "일광표 버섯 조명 T12 · LED 무드등 · 충전식(무선) · 터치식 스위치·밝기 조절 · 230×100×160mm · 400g · ABS·PC · 배터리 2000mAh(오늘의집 고시, G마켓 2200mAh 표기) · 조명 시간 7~12시간(판매처 안내) · 색온도 3000K~6000K · 내장 전지 안전확인 YU10756-21002(상품 고시) · 1년 A/S",
+   "summary": "19,900원(12/26~27 로우차트 외부 가격 추적 · 로켓배송 표기 · 관측 리뷰 124개) · 관측 최저 18,500원·최고 19,900원·최근 3주 평균 19,900원과 같은 수준 · 단점: 관측 최저보다 1,400원 비쌈, 무드등이라 메인 조명 아님, 7~12시간 뒤 충전 필요 · 사진은 화이트 색상 연출 컷(가격·리뷰는 민트 옵션 기준)",
+   "price": 19900,
+   "reviews": 124,
+   "thumb": "assets/ep69.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6024220&pageKey=9211185945&itemId=27210620386",
+   "source": "coupang",
+   "createdAt": "2026-12-27T14:20:00+09:00",
+   "tags": [
+    "버섯조명",
+    "무드등",
+    "무선무드등",
+    "일광표",
+    "인테리어소품",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-27T14:20:00+09:00",
+   "youtube": "https://youtube.com/shorts/p4zL8zZctJI",
+   "threads": "https://www.threads.com/@livingpick_today/post/DhcHoSjkzkh",
+   "instagram": "https://www.instagram.com/p/DhcH67hRuXg/"
+  },
   {
    "id": "ep68",
    "ep": 68,
