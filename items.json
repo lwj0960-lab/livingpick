@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-28T09:45:00+09:00",
+ "updatedAt": "2026-12-28T20:22:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -87,6 +87,31 @@
   }
  ],
  "items": [
+  {
+   "id": "ep71",
+   "ep": 71,
+   "category": "kitchen",
+   "title": "쿠첸 전기압력밥솥 6인용, CRS-FCWK0670K (블랙)",
+   "model": "쿠첸 전기압력밥솥 6인용 CRS-FCWK0670K · 열판압력밥솥 · 다이킹코팅 내솥 · 분리형 커버 · 자동세척 · 잡곡 쾌속 29~37분(2~4인분 기준) · 백미 쾌속 · 밥맛조절 · 현미·찜·죽·슬로우쿡 · 에너지 1등급 · 취사 1,040W·보온 140W · 264×268×368mm · 제조 중국(Midea Cuchen) · 수입 (주)쿠첸 · A/S 1577-2797 · KC JU07517-12001S / MSIP-REI-LIH-CJS-FA0600V",
+   "summary": "12/28 추적 관측가 143,950원 (와우회원가 133,870원) · ★4.6 · 상품평 약 7,070개 · 추적 사이트 교차값(쿠팡 상세 미확인 · 결제 화면 확인) · 로켓배송·무료배송(추적 관측) · 최근 3주 평균 143,371원 수준 · 단점: IH 아닌 열판 방식, 와우회원가 멤버십 기준, 6인용·264×268×368mm 자리 확인",
+   "price": 143950,
+   "reviews": 7070,
+   "thumb": "assets/ep71.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6024220&pageKey=8087867523&itemId=17596000516",
+   "source": "coupang",
+   "createdAt": "2026-12-28T20:22:00+09:00",
+   "tags": [
+    "압력밥솥",
+    "쿠첸",
+    "전기밥솥",
+    "6인용밥솥",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-28T20:22:00+09:00",
+   "youtube": "https://youtube.com/shorts/HNzL5E2tBnQ",
+   "threads": "https://www.threads.com/@livingpick_today/post/DhfX9AkEwuB",
+   "instagram": "https://www.instagram.com/p/DhfYMHfhi4x/"
+  },
   {
    "id": "ep70",
    "ep": 70,
