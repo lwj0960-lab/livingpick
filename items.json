@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-29T10:10:29+09:00",
+ "updatedAt": "2026-12-29T20:30:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -87,6 +87,31 @@
   }
  ],
  "items": [
+  {
+   "id": "ep73",
+   "ep": 73,
+   "category": "health",
+   "title": "인사이디 무선 전동 미니 마사지건, IMG-300 (블랙)",
+   "model": "인사이디 무선 전동 미니 마사지건 IMG-300 블랙 · 130×128×44mm · 390g · ABS 외 · 최대 3,200회/분(최저 1,500회/분) · 6단계 · 헤드 4종(라운드볼·플랫·스파이럴·U자) · 1500mAh 7.4V · 정격 5V 2A · USB-C 충전 약 2시간 · 사용 1~3시간(다나와 표기 · 설명서 확인) · 39dB(판매처 표기) · 2022.08 출시 · 제조 Shenzhen Chuangpinshang Electronic Technology Co., Ltd · 수입 ㈜제이엘통상 · 중국 · A/S 031-366-6355 · KC 전지 안전확인 XU102522-21002A(Safety Korea 적합 · 전지 인증) · 본품 R-R-JEL-IMG-300 판매처 기재(공식 조회 미확인) · 판매 재고 라벨 미확인 · 목·척추·뼈 직접 사용 금지",
+   "summary": "12/29 추적 관측가 19,900원 · 로켓배송 · ★4.5 · 리뷰 12,478개(로우차트 12/29 · 사이트별 차이: 타이밍 6,411) · 추적 사이트 교차값(쿠팡 상세 미확인 · 결제 화면 확인) · 최근 3주 평균 19,728원 수준 · 관측 최저 16,910원 · 단점: 관측 최저보다 +2,990원, 강도 개인차, 버튼식 6단계, 목·척추·뼈 직접 사용 금지",
+   "price": 19900,
+   "reviews": 12478,
+   "thumb": "assets/ep73.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6024220&pageKey=7937124717&itemId=21849951719&vendorItemId=86420134711",
+   "source": "coupang",
+   "createdAt": "2026-12-29T20:30:00+09:00",
+   "tags": [
+    "미니마사지건",
+    "인사이디",
+    "마사지건",
+    "어깨마사지",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-29T20:30:00+09:00",
+   "youtube": "https://youtube.com/shorts/YpkcSIld5_8",
+   "threads": "https://www.threads.com/@livingpick_today/post/Dhh8g03k8Rs",
+   "instagram": "https://www.instagram.com/reel/Dhh81__h_Iz/"
+  },
   {
    "id": "ep72",
    "ep": 72,
