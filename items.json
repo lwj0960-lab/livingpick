@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-28T20:22:00+09:00",
+ "updatedAt": "2026-12-29T10:10:29+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -87,6 +87,31 @@
   }
  ],
  "items": [
+  {
+   "id": "ep72",
+   "ep": 72,
+   "category": "desk",
+   "title": "오아 아이브릭 블루투스 스피커, OA-SP600, 골든우드",
+   "model": "오아 아이브릭 블루투스 스피커 OA-SP600 골든우드 · 우드·알루미늄 · 150×85×75mm · 510g · 8W 풀레인지 유닛 ×2(판매 페이지 표기 최대 16W / 사용설명서 5W 표기 차이) · 2채널 스테레오 · 90Hz~20kHz · 블루투스 4.2 · AUX · TF(microSD) · 마이크 내장 핸즈프리 · 1200mAh · 최대 10시간 재생 · 충전 약 4시간 · DC 5V/1A · 2017.01 출시 · 제조 E-TRENDS (HK) TRADE LIMITED · 수입 오아(주) · 중국 · A/S 1661-4555 · 본품 KC R-R-K2c-OA-SP600-1 · 내장 전지 인증 미확인",
+   "summary": "12/29 추적 관측가 21,760원 · ★4.6 · 상품평 약 6,800개(골든우드 옵션 페이지) · 추적 사이트 교차값(쿠팡 상세 미확인 · 결제 화면 확인) · 로켓배송(추적 관측) · 최근 3주 평균 22,520원보다 3% 저렴(로우차트) · 관측 최저 19,920원 · 단점: 블루투스 4.2, TWS 미지원, 표기 16W vs 설명서 5W, 딥우드 반품만",
+   "price": 21760,
+   "reviews": 6800,
+   "thumb": "assets/ep72.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6024220&pageKey=9544611280&itemId=22188321885",
+   "source": "coupang",
+   "createdAt": "2026-12-29T10:10:29+09:00",
+   "tags": [
+    "블루투스스피커",
+    "오아아이브릭",
+    "우드스피커",
+    "데스크소품",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-29T10:10:29+09:00",
+   "youtube": "https://youtube.com/shorts/gGrryNgRXnk",
+   "threads": "https://www.threads.com/@livingpick_today/post/Dhg1wYMk60V",
+   "instagram": "https://www.instagram.com/p/Dhg2SOcx-E2/"
+  },
   {
    "id": "ep71",
    "ep": 71,
