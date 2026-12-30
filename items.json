@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-29T20:30:00+09:00",
+ "updatedAt": "2026-12-30T09:40:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -32,6 +32,10 @@
   {
    "id": "living",
    "label": "생활잡화"
+  },
+  {
+   "id": "home",
+   "label": "홈·겨울 소품"
   },
   {
    "id": "tool",
@@ -87,6 +91,31 @@
   }
  ],
  "items": [
+  {
+   "id": "ep74",
+   "ep": 74,
+   "category": "home",
+   "title": "자취도감 강아지 후드 담요 대형 90x140 (브라운)",
+   "model": "자취도감 강아지 후드 담요 대형 90x140 · 90×140cm · 브라운 · 폴리에스테르 · 망토형 후드 · 강아지 얼굴 후드 + 긴 귀 · 가슴 스냅 단추 1개 · 양쪽 일체형 미튼 손 포켓 · 수면양말 1켤레 증정(네이버 브랜드몰 기준 · 쿠팡 동일 구성 미확인) · 중국산(자취도감) · 판매 뷰티홈라이프 · 무게·세탁 방법 미확인 · KC 전기 인증 해당 없음(전기용품·전지 없는 섬유 제품)",
+   "summary": "12/30 추적 관측가 13,050원(로우차트 12/29 관측값 · 12/30 확인) · 로켓배송 · ★4.0 · 리뷰 11개(로우차트 12/29) · 추적 사이트 교차값(쿠팡 상세 미확인 · 결제 화면 확인) · 3주 평균 12,347원 대비 5.7% 높음 · 관측 최저 12,060원 · 단점: 관측 최저보다 +990원, 리뷰 11개, 무게·세탁 미확인, 오픈형",
+   "price": 13050,
+   "reviews": 11,
+   "thumb": "assets/ep74.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6024220&pageKey=9780856470&itemId=29281539238&vendorItemId=96198154453",
+   "source": "coupang",
+   "createdAt": "2026-12-30T09:40:00+09:00",
+   "tags": [
+    "강아지후드담요",
+    "후드담요",
+    "입는담요",
+    "겨울소품",
+    "생활픽"
+   ],
+   "addedAt": "2026-12-30T09:40:00+09:00",
+   "youtube": "https://youtube.com/shorts/PEYJIa2nOWQ",
+   "threads": "https://www.threads.com/@livingpick_today/post/DhjXm3yE6C3",
+   "instagram": "https://www.instagram.com/reel/DhjX8ysOvk-/"
+  },
   {
    "id": "ep73",
    "ep": 73,
