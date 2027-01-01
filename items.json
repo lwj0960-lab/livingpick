@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2027-01-01T09:40:00+09:00",
+ "updatedAt": "2027-01-01T23:30:00+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -92,9 +92,38 @@
   {
    "id": "laundry",
    "label": "빨래·건조"
+  },
+  {
+   "id": "network",
+   "label": "홈 네트워크·통신"
   }
  ],
  "items": [
+  {
+   "id": "ep77",
+   "ep": 77,
+   "category": "network",
+   "title": "티피링크 듀얼밴드 와이파이 증폭확장기, RE200, 1개 (TP-LINK)",
+   "model": "TP-LINK RE200 V5 · AC750 · Wi-Fi 5(802.11ac) 듀얼밴드 · 최대 링크속도 5GHz 433Mbps + 2.4GHz 300Mbps(이론값) · 안테나 내장 3개 · 유선 1×10/100Mbps(RJ45) · 증폭기/AP 모드 · OneMesh · WPA3 · WPS 버튼 · 전원 스케줄 · 약 6.5W · 110.0×65.8×75.2mm 벽면 장착형 · 구성 RE200 본체+빠른 설치 가이드(랜선 포함 여부 미확인) · 인증 KC·CE·FCC·RoHS(제조사 표기) · 무게·제조국 미확인",
+   "summary": "12/28 추적 관측가 26,600원(로우차트 12/28 관측값 · 1/1 확인) · 로켓배송 · ★4.5 · 리뷰 1,815개(로우차트 12/28) · 최대적립 1,330원 · 추적 사이트 교차값(쿠팡 상세 미확인 · 결제 화면 확인) · 관측 최저 19,400원·관측 최고 29,150원(현재 최저 대비 +7,200원) · 최근 3주 평균 26,742원과 같은 수준 · 90일 중 55일 이하 · 마지막 변동 12/18(−300원) · 단점: Wi-Fi 5 세대(유선 100Mbps), 관측 최저 대비 +7,200원, 공유기 대체 아님·설치 위치에 따라 체감 차이, 정가·재고·도착일 미확인, 쿠팡 상세 미확인",
+   "price": 26600,
+   "reviews": 1815,
+   "thumb": "assets/ep77.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6024220&pageKey=1456585&itemId=6352324&vendorItemId=3026443766",
+   "source": "coupang",
+   "createdAt": "2027-01-01T23:30:00+09:00",
+   "tags": [
+    "와이파이확장기",
+    "와이파이증폭기",
+    "티피링크",
+    "RE200",
+    "생활픽"
+   ],
+   "addedAt": "2027-01-01T23:30:00+09:00",
+   "youtube": "https://youtube.com/shorts/a9FmIgDYw9o",
+   "threads": "https://www.threads.com/@livingpick_today/post/DhqBMFbE_zz",
+   "instagram": "https://www.instagram.com/p/DhqBd4GB5Vp/"
+  },
   {
    "id": "ep76",
    "ep": 76,
