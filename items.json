@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2027-01-01T23:30:00+09:00",
+ "updatedAt": "2027-01-02T10:12:06+09:00",
  "channel": {
   "name": "오늘의 생활픽",
   "tagline": "자취·살림에 바로 써먹는 가성비 생활 꿀템 모음 🏠✨",
@@ -96,9 +96,38 @@
   {
    "id": "network",
    "label": "홈 네트워크·통신"
+  },
+  {
+   "id": "coffeetea",
+   "label": "커피·티·홈카페"
   }
  ],
  "items": [
+  {
+   "id": "ep78",
+   "ep": 78,
+   "category": "coffeetea",
+   "title": "티도요 홈카페 스텐 차망 티머그컵 G107 500ml, 블루, 1개 (TIDOYO)",
+   "model": "TIDOYO G107 · 500ml · 유리 + 스테인리스 스틸 · 머그 1개 + 스테인리스 스틸 차망 + 뚜껑 · 약 높이 12cm × 폭 12cm · 바닥 지름 약 8.3cm(KPLENTY 표기 근사값) · 제조국 중국 · 수입판매원 프로방스코리아 · 식약처 수입식품 표시: 강한 충격에 의한 파손 주의 · 가열조리용으로 사용하지 마십시오 · 급격한 온도 변화 주의 · KC 해당 없음(전기용품 아님) · 무게 미확인",
+   "summary": "1/1 추적 관측가 10,900원(로우차트 1/1 관측값 · 1/2 확인) · 로켓배송 · ★4.5 · 리뷰 697개(로우차트 1/1) · 관측 최저 8,900원·관측 최고 10,900원(=현재) · 최근 3주 평균 10,900원과 같은 수준 · 90일 중 90일 이 가격 이하 · 최대적립 545원 · 단점: 지금이 관측 최고(+2,000원), 유리라 충격·급한 온도 변화 주의, 가열조리용 아님, 정가·재고·도착일·판매자·반품 조건 미확인, 쿠팡 상세 미확인 · 결제 화면 확인",
+   "price": 10900,
+   "reviews": 697,
+   "thumb": "assets/ep78.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF6024220&pageKey=9570500285&itemId=28564552208&vendorItemId=75314824949",
+   "source": "coupang",
+   "createdAt": "2027-01-02T10:12:06+09:00",
+   "tags": [
+    "티머그",
+    "차망머그",
+    "티도요",
+    "홈카페",
+    "생활픽"
+   ],
+   "addedAt": "2027-01-02T10:12:06+09:00",
+   "youtube": "https://youtube.com/shorts/v64qpT8QexY",
+   "threads": "https://www.threads.com/@livingpick_today/post/DhrJ2Oyk2iO",
+   "instagram": "https://www.instagram.com/p/DhrKdf6BqZf/"
+  },
   {
    "id": "ep77",
    "ep": 77,
